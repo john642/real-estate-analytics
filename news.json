@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T00:03:46.178562+00:00",
+  "updated_at": "2026-12-06T15:39:09.380997+00:00",
   "items": [
+    {
+      "category": "Мировая экономика",
+      "title": "Мировые рынки столкнулись с трудностями после смерти Уоррена Баффетта, отмечает Мохамед А. Эль-Эриан",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTVIcXNVc3pRN1Nrb3kzZ05VMEFMWG9OQ08xQmJmTDl0a1pzSVVqb3oxc2c3X292MG9tQUNhZlFhM0poNnNud0FCdVd5SEFlMEk5SEtvVWtqYTNoQnZfVkFnU29DVzNTUUV3WUdMU21XWUJuUWJDbTB4MVpYNHd4Sm9KNmVSeTlMb1ZMTjA0NFhsNUVfa2lOOA?oc=5",
+      "published": "Sun, 06 Dec 2026 06:15:08 GMT",
+      "source": "Traders Union",
+      "description": "Мировые рынки столкнулись с трудностями после смерти Уоррена Баффетта, отмечает Мохамед А. Эль-Эриан Traders Union"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Застройщики заманивают новогодними скидками: почему покупка квартиры может обернуться переплатой",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VeVBKcXE3VVRDbHNLcFNTZUhZWDQxdnpkTFRvS1hjTkZnMUdKNFlqTUZOazg2YnFPVEFhREZMTTZQYW9aN0pqVGs4MV_SAVJBVV95cUxPQUNyb1FpeUF4NkNkT3AybkYyZzVYRVhRZ3JvelpYYUJQNjJGRU1aSkcxUUtTU18yMElqRVI0d013YnR1ZE9VLTExWklncDA4OHZ3?oc=5",
+      "published": "Sun, 06 Dec 2026 04:09:38 GMT",
+      "source": "Банки Юга.ру",
+      "description": "Застройщики заманивают новогодними скидками: почему покупка квартиры может обернуться переплатой Банки Юга.ру"
+    },
     {
       "category": "Девелоперы и продажи",
       "title": "Покупатели проснулись, квартир ещё много. Что происходит с недвижимостью Крыма после запуска ипотеки под 8%",
@@ -27,14 +43,6 @@
     },
     {
       "category": "Девелоперы и продажи",
-      "title": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVN2Vll6aU00X3hzS0thRnAwNzlOVXRyWURXcGRhSnlROG0wOW9QR09GbndqdTFRTTRzWk9yQjlDMENFcGdRZ3RGbFRaQjFaQ194RldiY0JOcjZOYmFZa1pETFNadGJxZzhoNWhaZHg5WU54TEI5VnZEOWNZSU9kTzJ4eGxTdzk0WFRzWWRuLWJfYldqZWdZSVQ3bjJpVlRybXNKaDViUUhuQQ?oc=5",
-      "published": "Fri, 04 Dec 2026 04:10:18 GMT",
-      "source": "Движение.ру",
-      "description": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков Движение.ру"
-    },
-    {
-      "category": "Девелоперы и продажи",
       "title": "Россиянам придется платить за ипотечное жилье в два раза больше",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoQTN2NjdOckpyMVk2WWw3RzdCS3VZRU83N0RPdTFwc1FmOFJuT0hfVTdQdE8ydjJIVDluT25WLUthcnUxb3Bv?oc=5",
       "published": "Thu, 03 Dec 2026 23:14:00 GMT",
@@ -48,14 +56,6 @@
       "published": "Thu, 03 Dec 2026 10:52:06 GMT",
       "source": "Новости Севастополя",
       "description": "Квартиры проданы, деньги ещё не получены. Где накапливаются риски российского рынка новостроек Новости Севастополя"
-    },
-    {
-      "category": "Экономика России",
-      "title": "Инфляцию победили, экономику остановили? Чем опасна политика высоких ставок",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnVRWGVIQTI4aGxYZFUzbTNadnU1eVl2T0xWODhXQ3RVaWZFa3daamZCeXd4RC16SF9QS1YxQ1N4eFVSa0Vxa0U5TVBudWhKQXAtaHBLMzJRNFE4bkFOUmgzTG5CWGkwYmFhdEhsZ2ZaTFQ2YVdnS2UxbGpFbjAwZlAtMA?oc=5",
-      "published": "Thu, 03 Dec 2026 07:53:00 GMT",
-      "source": "Правда.Ру",
-      "description": "Инфляцию победили, экономику остановили? Чем опасна политика высоких ставок Правда.Ру"
     },
     {
       "category": "Девелоперы и продажи",
@@ -82,12 +82,28 @@
       "description": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год Финансы Mail"
     },
     {
+      "category": "Экономика России",
+      "title": "Эльвира Набиуллина: ключевая ставка в 21% выполнила свою задачу",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1pzOXhUdk10RUl2MGk4eEhIN3pTNHdsLVYtWm9JU0cwdE80d3dOV2VIRWlOcC14UXdlTC05bDRjQjdkb1JKUkJOaFlld0FWNEw5ZURxUzRtRmxWakkzLXJ4VGUxUXlSY3JMbmVkY1laZEI0aXVpQU41eG5waElzS1NSWFdwTmNMTjhpY1Q1dkpOUQ?oc=5",
+      "published": "Tue, 01 Dec 2026 10:13:00 GMT",
+      "source": "Эксперт",
+      "description": "Эльвира Набиуллина: ключевая ставка в 21% выполнила свою задачу Эксперт"
+    },
+    {
       "category": "Недвижимость Москвы и МО",
       "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в ноябре",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ydmpqQ0pmUXp4V0pkbUtRZ3NoaXdULVBvMDBmYTQ4RHp6alI2ZzZ2UE9TVDVRNm1paE96WjFJZ2xqWG1ZdkpKVUNEVV9ZNUVLeVFDOGFMRW1nTzVBRUxrMW56RjJvN25oVVM2QTZiTQ?oc=5",
       "published": "Tue, 01 Dec 2026 07:45:03 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в ноябре Novostroy-M"
+    },
+    {
+      "category": "Ипотека и регулирование",
+      "title": "Адресная ипотека, война с вейпами и дачи без оброка: важное в ноябре",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GYU56RktMaWtqQWk4QzBkOWVmc1dTTUhXNC16SHNEOXhKY1ZMU3pDbHdwS0E2Zk9YX3NSb25tOVY1Njh4TG5YS0RKR2JZdEtuX2lrcDBRS2F4eXlJTDNXbHdkeUUxYXdt0gFzQVVfeXFMTnF3MGlfTGlOb0hoTUJRc0ZxOHAxZVRsbjJZRlNyMVJkSk5yU3huOWxVLUZvS3VSQjUxTEZNdEFrTnVDWjFVRmFvcExDUVVTTGdmX2hDMzNROFVzNnoxSkpaR0pxYUVaTDZrVEhWWXJ4aUdHcw?oc=5",
+      "published": "Mon, 30 Nov 2026 05:07:00 GMT",
+      "source": "dp.ru",
+      "description": "Адресная ипотека, война с вейпами и дачи без оброка: важное в ноябре dp.ru"
     },
     {
       "category": "Девелоперы и продажи",
@@ -202,6 +218,14 @@
       "description": "Глава Агентства выступила на Конгрессе финансистов Казахстана GOV.KZ"
     },
     {
+      "category": "Экономика России",
+      "title": "Набиуллина о ключевой ставке, инфляции и рубле: главные заявления главы ЦБ в Госдуме",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnZRRTQ3cHBialV6TW8xYzB1RmkwMkhmQ1BhQXRmdGtJSVN0dFdFellxTXh5cDJxUmp4SDhYZDJfWkladU9WbFNxcWRJVThnQmQxYzNaMURZNDk3MS1yOVlnaV9XZGlieW1yMUFkMGFrdklKUDZNbUZta2VHMmFpb2s2WW00UjZhYzRTc2hDaU5HcDdkX3lDMlFpRkZCZlBIYjN2Y0daOVJqdW9JSE9mVF9aMkJjODdMeHNnYW5GcUdWY2dOMlBCRjhvWldETnJs?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "TKS.RU",
+      "description": "Набиуллина о ключевой ставке, инфляции и рубле: главные заявления главы ЦБ в Госдуме TKS.RU"
+    },
+    {
       "category": "Недвижимость Москвы и МО",
       "title": "Запуски новостроек в Москве за год снизились вдвое – новости на сайте Novostroy-M.ru",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WWFNNE9oc1NFV2lYb3Z6bE0wX3hXcktSbm45SkZJaTI1QThRUGp6OVdTVzhuVk9wVUVadjFCS1VuSlpEMzRmZjRVQzRmS1FZVmZwRlRyMDFOWVFrMmRVSUFLU1NGWDI4LVlPY2t2NA?oc=5",
@@ -219,11 +243,11 @@
     },
     {
       "category": "Девелоперы и продажи",
-      "title": "У застройщиков проблемы: стоит ли ожидать снижения цен на жилье?",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGFMTW1LUnZiQ0U5M0NJamlVTFlkaUMyU0Z2c3NyalhLS3FYeUQwRlFJVG9XdThPc0FoY3NQTm5YYXB4cDQ4UHVoV3JTYW1kT1NXcW1objdob1NBMEdhRWRGQTR3QmVDcnBMdUhWRmJxZm44Y3FuaVBHR2NBSTVPai1SN1hIbTU0UGNoTlp6SS1ZSmVDVV8yUW5BX2p3R0FKRjg1N1l5bVYxc3NmVDBqeUNETWNZNm5GVnJrQnFENA?oc=5",
-      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "source": "Финам",
-      "description": "У застройщиков проблемы: стоит ли ожидать снижения цен на жилье? Финам"
+      "title": "Покупка квартиры бизнес-класса в Москве в 2026 году: варианты ипотеки и рассрочки",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvbXp4TWN1aVdNcGh6S1c2R2JnTl9kNU1pZDc3ejNXQUZzZ2VOY3Q3X2JHLVBzZUZCSVloZWo0TUthenFoT193N1FpQUhfb2NqWlJ3?oc=5",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "source": "Sostav.ru",
+      "description": "Покупка квартиры бизнес-класса в Москве в 2026 году: варианты ипотеки и рассрочки Sostav.ru"
     },
     {
       "category": "Ипотека и регулирование",
@@ -338,14 +362,6 @@
       "description": "Банк России впервые за полтора года решил не снижать ключевую ставку Forbes.ru"
     },
     {
-      "category": "Мировая экономика",
-      "title": "Нефть, Иран, облигации и рынок: названы главные риски для мировой экономики",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3dSeXV4WGNjSVIwTmNUd3NKUFhkRVRJR2ZyWGlSbGdBdW5yTVV5VllkUkRGV25nSnFpX3FNM1ZYbnktN21PbjZZNWlWOGRBdFY4R1lxWkgtM2pBWWRESlpGRktWTVFxdHJmWGVZQUUxMjlpVU9NNGI5TVJ0LXgwV3NTeWdCN1BRa1FPcGx4NzhlMkNVSHRxaHlPVGRPOGhZMkE0b3Ywa3BnUGJMTllvckdnMEJZYkdoTUhxbDdDOA?oc=5",
-      "published": "Mon, 07 Sep 2026 04:00:36 GMT",
-      "source": "Caravan-Info KG",
-      "description": "Нефть, Иран, облигации и рынок: названы главные риски для мировой экономики Caravan-Info KG"
-    },
-    {
       "category": "Экономика России",
       "title": "Что будет с экономикой России в 2027–2029 годах: сценарии Банка России",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUk1GODFtQnhsaFB5TV9TY1dYdDRNTXB3VDFzdmNld0Jka3JZVlVSRVRtWlp3QTJ5Rk1oQWxTMzQtZHlJTDZ5X3RFQ1BpclZaRERYN3FJMVYxNlBEMkYwVHVjd0Q1c2I1UmoyUXFuNzc3VElLNUFDbU1DWUJVUHZnV3M3S3RUUnZ6dEVrOHpuejhMM2Z2aFl1QUQyYUdBdnNKei1z?oc=5",
@@ -451,6 +467,14 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
+      "title": "Итоги июля: спрос на новостройки стабилизировался, но в «старой» Москве резко снизилась доля ипотеки",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rQm1PMkR5cE1HdTU2YnVGNDRITDBHREEwZ1FMWkFadEgtWlJ4R3VpT1NxY3dZZWpURWdRYTNEWUZibk1Vdkg5d0lWRTFJZ0xiSUZKSkxZcTVScFh1eW5iMlB2SVd6UQ?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Итоги июля: спрос на новостройки стабилизировался, но в «старой» Москве резко снизилась доля ипотеки Novostroy-M"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
       "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июле",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1acVpSVnVySWVpRTNqbnNnTmFCNGMyekRxNG4tUkd3QWszR3VrQmhzaW14Q2t4Q2JnaFpCbnBuOFhPcncxNzlXWEtvY3hSRDJKUGRzb0lqZ3FsY210eWl5ZEZPeUhwLUo3X2ZGOHBjdTFMZw?oc=5",
       "published": "Fri, 31 Jul 2026 07:00:00 GMT",
@@ -466,28 +490,20 @@
       "description": "Экономические вузы Москвы: рассказываем о программах, стоимости и условиях обучения skillbox.ru"
     },
     {
-      "category": "Экономика России",
-      "title": "Экономист Сергей Коныгин прогнозирует, что ЦБ не снизит ключевую ставку из-за ускорения инфляции",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EVlJGM3NBSGVwTGlOMmt3NlVaU2p2THV0YlI2Njh6Ykh4dkRJaWpMVWhGSUt4SkV3TXQxcGdPdzhRZl9kWDM5MWc1NmJacG1rc2VfM0toOXYwT1RDUEpj?oc=5",
-      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
-      "source": "Эксперт",
-      "description": "Экономист Сергей Коныгин прогнозирует, что ЦБ не снизит ключевую ставку из-за ускорения инфляции Эксперт"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYms4Qm5qamt3V04wQXV0WGZISElXV05CenNXUWs5eGlPQTRDQ05NbEJsR3Y1bExpMjJFcnpadE1LUjF6aXV6akYySnZlNzVUeUthQXNfNFQwWW5zVU1OQVYtNUlOQ08wYm91bg?oc=5",
-      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне Novostroy-M"
-    },
-    {
       "category": "Ипотека и регулирование",
       "title": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRXVnUWEzRjZxSGNSSWhEbnhmMDZkNmdQdlJzZDlFWEY1VW9JdGRBNy0zLUp0MUVFaVU4R3dXOHBBTTJ4NEU2QVVuV0VpYWNoX2xYbkpUck7SAVNBVV95cUxNWTFISTdyZnk1Q0dTLWhVTmw1T0hGZkVvNDFyUTZBbUgxNkxpTjBja3FzLURHQl9za0tWTjlNbWZzTzhsUFhtSk1IVC00cEZTc0h1QQ?oc=5",
       "published": "Tue, 30 Jun 2026 07:00:00 GMT",
       "source": "БИЗНЕС Online — Новости Казани",
       "description": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки БИЗНЕС Online — Новости Казани"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "ЖК \"Гранель Аникеевский\"",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BUTJMMDNIRjNsTzQwcndpTE9Jcy05elhHTzFWaWs3QzFqbTBtblpRNUt1enQ4V2t3TVJRODVyT1VEVVhEaG9Na3lfVE95b1JsNFVDdlhoM3B2bHJxcXdnRmdzYktuMXpHMktMNg?oc=5",
+      "published": "Mon, 29 Jun 2026 14:29:04 GMT",
+      "source": "Домклик",
+      "description": "ЖК \"Гранель Аникеевский\" Домклик"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -523,14 +539,6 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "Новостройки зависли в продаже. Как меняется рынок жилья после ипотечного бума",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Pa2VqbVJtdlpHYlFBbmpUYkN6RFcxZjBsLWE3TlFYclFjVjMyb1dEWnF4TnFOb25NUkVhdUt0dmlUeXk1cEpYQlhVTEV2WXhRSU1hRWdyTQ?oc=5",
-      "published": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "source": "ФОНТАНКА.ру",
-      "description": "Новостройки зависли в продаже. Как меняется рынок жилья после ипотечного бума ФОНТАНКА.ру"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
       "title": "Застройщики не могут распродать почти треть нового жилья",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1JkcVE3dHdFTUIzRlVoWlpLazdpTXZJM3NYTmVvVzU0T250Q0FibmVzZWxCS3FCcGZ1bjRnTUxIMUIwa1Z0ak41YUVSLTRIM2p3TXpuWG5BSUozSzdZSmN0cTVPeXFoVDFROVZTLXJ6VzVlbXZnSFZhSnIyeVdUOXUwZkNRcUxFS2laV2RWU1ItMHpPQ1E?oc=5",
       "published": "Mon, 15 Jun 2026 07:00:00 GMT",
@@ -552,14 +560,6 @@
       "published": "Mon, 01 Jun 2026 07:03:45 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в мае Novostroy-M"
-    },
-    {
-      "category": "Ипотека и регулирование",
-      "title": "Закон установит предельные штрафы по рассрочке на жилье",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NXV6MTgyYndhQ3JtcnV4OHE5eFFYbExYNlR2QUFGWU1ZdnU0aXIwcUZ2ejl1dU9wNExWMXA0MFJnNHp6SnF1Q3VHendFUW5BNUE?oc=5",
-      "published": "Thu, 12 Feb 2026 08:00:00 GMT",
-      "source": "Центральный Банк России",
-      "description": "Закон установит предельные штрафы по рассрочке на жилье Центральный Банк России"
     }
   ]
 }
