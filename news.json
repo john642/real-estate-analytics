@@ -1,21 +1,85 @@
 {
-  "updated_at": "2026-12-07T00:12:52.437920+00:00",
+  "updated_at": "2026-12-08T18:24:49.032083+00:00",
   "items": [
+    {
+      "category": "Экономика России",
+      "title": "Экономике России мешают расти инфляция и нехватка кадров",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pcDRWY1U4am5JYmlqRjFZanJWVjZUcjdqNl9zMmcxbmhTd21QNFRPS3lUaE11ZGZrcGRLbHNfdnJwTHdoQlJYV2E1eHMwX0XSAVRBVV95cUxNbVNoaFFja29ZcEZTXzVvRGJCWnJKWmktTXBHM3pvRVhySXYxX1hQenoweno5TEFPUGE1VWJMMmlSUFp4TjFxVFJxN3A3SzEzY1JpMTY?oc=5",
+      "published": "Tue, 08 Dec 2026 10:44:00 GMT",
+      "source": "АТВ Ставрополь",
+      "description": "Экономике России мешают расти инфляция и нехватка кадров АТВ Ставрополь"
+    },
+    {
+      "category": "Экономика России",
+      "title": "«Центробанк вполне может и с инфляцией бороться, и экономический рост ускорить. Добиться этого просто»",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDRhSDhpd05TODhqV3dITDRyazA5OGVtTWk0a2QtcHhnR0VDeEpWbFFRVnhWdzRHS3NTUmI5TWE0dC1zV1p6TE1CZ1Rqb0ZyVmF5bm9JOVRyN0VpeTQycDBwWEZzQjROYnlNZGJmQWpGd0JmbUxmTXoyVmE0cU1wbW1RakZkemJMWHVwMERRdno5YzlhekNrdWNLRDh1V202YjgzUlhONUtQTjZPdngtSF9YdG5zNV9heU1vODcxbnUwd1BKV2pTcmczVTE?oc=5",
+      "published": "Tue, 08 Dec 2026 10:30:47 GMT",
+      "source": "Вести КАМАЗа",
+      "description": "«Центробанк вполне может и с инфляцией бороться, и экономический рост ускорить. Добиться этого просто» Вести КАМАЗа"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Застройщики просят расширить программу, рассчитанную на полгода",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkRMYnNlbmVvUGRuZzRVX2trcXhWSEdLMEVYOEtkZDRXb29JLW1RazNuVU8tS0FHVUdVOU9Ld2NiMmdvOXIxYVFFSTBscm9ia1I3QXBJSUNka1NhQ0RoSXFJbnQ3WlBDTElvNnNUU194cjkxeDBCc0VOdkY1clJMMVJVdnVWekl2UU9EdEQ0RldKZw?oc=5",
+      "published": "Tue, 08 Dec 2026 09:55:00 GMT",
+      "source": "Restate.ru",
+      "description": "Застройщики просят расширить программу, рассчитанную на полгода Restate.ru"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Девелоперы скупают землю несмотря на падение продаж новостроек",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0tUbEdvbzZtQjhIWXRCS3ZQYnl0U2x5d1ZLcUNmNW5lYUwtSTdTekxFc3p1NWhJY05NcWdnYkxTVHFncFdMS2VWZlpyc3lUbVRYQmd4QTdqa0lINkdtUHdwLTZJa1FvdTZxNzZYVmdrTEU4TTBVVnR6b21BZlJqTUFwYzJYUVpibVBUUFNSc2FVX1ZFRGhBbmNwcVFBY2c?oc=5",
+      "published": "Tue, 08 Dec 2026 08:40:41 GMT",
+      "source": "Московская перспектива",
+      "description": "Девелоперы скупают землю несмотря на падение продаж новостроек Московская перспектива"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Девелопер «Мой Дом» предлагает особые условия покупки жилья с ипотекой от 0,5 %",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XX2Y2LUtRUzB3QUdmSWlqbFdiWS1keEM4blgwYVJNX1VmWkcyVmV3eVl1U2FxdTVBNVd4anVIMjVSOGFQWFNfYkU2WQ?oc=5",
+      "published": "Tue, 08 Dec 2026 06:29:00 GMT",
+      "source": "Банкфакс",
+      "description": "Девелопер «Мой Дом» предлагает особые условия покупки жилья с ипотекой от 0,5 % Банкфакс"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Квартиры без покупателей, покупатели без квартир. Российский рынок жилья попал в ипотечную ловушку",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN0RDRWJXZFNzaDhMbUVmWVVmdUxJaGZxMEI1X0FKd0NNOTJGNVN1ckFCMlhvQ1lIZXQzSzcySWRzQ2ZWWEktVUNtSWxPR3hZYVVJbVREdk9jVW5PLTdxTkxvbi14SEk3cnJVd1BYaGdtTDR5aDZQSEQ2empocE95S3MtcWNvZ09fWWRUTld3Uk5nTEcwZlNtNjJaZEU2YmlEcVBGb1lKbHJiWEdaZzB5M09sZnhKTWVhV21Xako2cnY2WWprS0hZ?oc=5",
+      "published": "Mon, 07 Dec 2026 10:32:35 GMT",
+      "source": "Новости Севастополя",
+      "description": "Квартиры без покупателей, покупатели без квартир. Российский рынок жилья попал в ипотечную ловушку Новости Севастополя"
+    },
+    {
+      "category": "Экономика России",
+      "title": "Перспективы экономики, часть 1: прогноз ЦБ по ставке и инфляции. За год ЦБ поднял прогноз средней ставки на 2027 год с 7,5–8,5% до 12,5–13,5%",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5najlkUF9yTW56SXVnU2l0Z1RaOXlWUnN1WHpZZ3QzVVZEUkFGTlZFN2dtNDdrTDFZR1Jxcjd0WjdkVlJiVWhueXVLYmt0QQ?oc=5",
+      "published": "Mon, 07 Dec 2026 07:21:35 GMT",
+      "source": "Smart-Lab",
+      "description": "Перспективы экономики, часть 1: прогноз ЦБ по ставке и инфляции. За год ЦБ поднял прогноз средней ставки на 2027 год с 7,5–8,5% до 12,5–13,5% Smart-Lab"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "В Петербурге и Ленобласти упали продажи квартир в новостройках",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUC14S2RQVk0zTnR5dmQwNVlVZmJMYUVlYmROUWVRZ05DSTJta3FiRXBTYmJJSFNJVG52amoyVWVzZzRNTzlEWW5Tb09fSW9fUWhsMkEyNUM1ODdPOXhLdkd0STRqTXVhLTZaSmtFZGNzTkFQb0FwVFlKSnhfSUJMSnU1YV9FRWtVLWNEU3VyS0FpOFJrZ3dzM9IBngFBVV95cUxPWHZYMC1EOE11TzBwaUI0b1NTR1NEZW9hNzhkdm9sWkt6dXFYZjhCb3MtUlh2VzZiMGE3VVc4ZlJFcFVFNEJHRkpHVUxISEVfX1NicnluS3VxczhEX3VwNmNWY0pJNVM4YnA0N3h3dzhSdmFLeVBYYjkxalJ4RDVwUzY2dFMzdHZpcjczcXhkbHNFN0FrRXJHck9DR3ZHdw?oc=5",
+      "published": "Mon, 07 Dec 2026 04:35:47 GMT",
+      "source": "78.ru",
+      "description": "В Петербурге и Ленобласти упали продажи квартир в новостройках 78.ru"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "В Петербурге и Ленобласти стали в два раза реже покупать квартиры в ипотеку",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KUTJqWWktMTZ1Q0RwRUM5NDZ1WHhoZDdTUEF1Mnp2MFFqRVFzaThfeXIwX05oSEN6b1lDbnRDZm9WOEtydlIwSktnQjRoNUNrLWNwaGxHZEhlbWUwY0ZBRVctUlpSVnfSAXJBVV95cUxPSzc1dkQ2YTZiczVYN2lhRWlPcUJ4SFo4bU42RjVGUHlob050R05RVEh5dk5JWlBOVjRFTGE4aTNWVkZsdEdsZUtZazlWY3pkTGRIRXgyTFRfLXdZOVYtb0lFQXNjYWJuMkVuX09WU1lxMkE?oc=5",
+      "published": "Mon, 07 Dec 2026 03:50:00 GMT",
+      "source": "dp.ru",
+      "description": "В Петербурге и Ленобласти стали в два раза реже покупать квартиры в ипотеку dp.ru"
+    },
     {
       "category": "Недвижимость Москвы и МО",
       "title": "В Московском регионе продолжают снижаться продажи новостроек и спрос на ипотеку",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbnBsbHVFVDktWmlUNTFWdTgzZjZpdjJJZTNPMlFlSzdpNmthYm01ZFMwSjJKZktQUEVOT0hKQWVwdVZHMmd6MVJtbURlME5Vd1UzWmszdHU4UUR4U3FTNmlhQmNyaVJCWEVnX0drNWlEWkZxOWc?oc=5",
-      "published": "Sun, 06 Dec 2026 21:02:29 GMT",
+      "published": "Sun, 06 Dec 2026 21:22:10 GMT",
       "source": "Novostroy-M",
       "description": "В Московском регионе продолжают снижаться продажи новостроек и спрос на ипотеку Novostroy-M"
-    },
-    {
-      "category": "Мировая экономика",
-      "title": "Мировые рынки столкнулись с трудностями после смерти Уоррена Баффетта, отмечает Мохамед А. Эль-Эриан",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTVIcXNVc3pRN1Nrb3kzZ05VMEFMWG9OQ08xQmJmTDl0a1pzSVVqb3oxc2c3X292MG9tQUNhZlFhM0poNnNud0FCdVd5SEFlMEk5SEtvVWtqYTNoQnZfVkFnU29DVzNTUUV3WUdMU21XWUJuUWJDbTB4MVpYNHd4Sm9KNmVSeTlMb1ZMTjA0NFhsNUVfa2lOOA?oc=5",
-      "published": "Sun, 06 Dec 2026 06:15:08 GMT",
-      "source": "Traders Union",
-      "description": "Мировые рынки столкнулись с трудностями после смерти Уоррена Баффетта, отмечает Мохамед А. Эль-Эриан Traders Union"
     },
     {
       "category": "Девелоперы и продажи",
@@ -24,6 +88,14 @@
       "published": "Sun, 06 Dec 2026 04:09:38 GMT",
       "source": "Банки Юга.ру",
       "description": "Застройщики заманивают новогодними скидками: почему покупка квартиры может обернуться переплатой Банки Юга.ру"
+    },
+    {
+      "category": "Экономика России",
+      "title": "Россия на пороге стагфляции? Прогноз и риски для экономики на 2027 год",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1h3RTF2S1NsYUs1WjRkampwUmVnQUhabTZpRElOanNPMVZfQk43dFhMRnoyUE9YQ0R6b3R6N1VYODFlSXhUTHJLTS0wMjdlRDFaaG13czZWcks2UjhOMGFyLTRCUC1IZTZFZ0EwYVZzUFBCUV9MMEQ2cHAtaVdJRFlJbmxiY2RXaHhIR0FVMDVUOHY0Z3QwR19iT3ljQm5QSGdSZE90VXd0SjNGS29ERkFQdFVaelUzb2hRR1ZwSkxRTS1ERkxrcXBweDREU0hGeTR1RFFHVF93dw?oc=5",
+      "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "source": "Финам",
+      "description": "Россия на пороге стагфляции? Прогноз и риски для экономики на 2027 год Финам"
     },
     {
       "category": "Мировая экономика",
@@ -51,19 +123,11 @@
     },
     {
       "category": "Девелоперы и продажи",
-      "title": "Дорогие квартиры и ипотека: что будет с остатками новостроек Москвы в 2027 году",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0ZxVUk0eUpBU0EzV0cyMjBnck95ZXJaN2RiOGlobkZuVWtqVjRxYmNKaDFiWXNQcVRCakpCRFczaVJ3RFUxMjBPSEVIS0s5aEhaR0hFcDd2V01GMmNUWms0eXMtbzR4akdMMHVuNnZFa3VJcXZCMHZYTGVESnNCOTZBVnRHMHFZQ1VPemZOY3NyeGJiZDI2QjZmSDY1THJ1OHM5elNQTmxNUDEwazJoWEgwc3g3ampZ?oc=5",
-      "published": "Fri, 04 Dec 2026 07:54:08 GMT",
-      "source": "Главный Региональный",
-      "description": "Дорогие квартиры и ипотека: что будет с остатками новостроек Москвы в 2027 году Главный Региональный"
-    },
-    {
-      "category": "Экономика России",
-      "title": "«Центробанк вполне может и с инфляцией бороться, и экономический рост ускорить. Добиться этого просто»",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDRhSDhpd05TODhqV3dITDRyazA5OGVtTWk0a2QtcHhnR0VDeEpWbFFRVnhWdzRHS3NTUmI5TWE0dC1zV1p6TE1CZ1Rqb0ZyVmF5bm9JOVRyN0VpeTQycDBwWEZzQjROYnlNZGJmQWpGd0JmbUxmTXoyVmE0cU1wbW1RakZkemJMWHVwMERRdno5YzlhekNrdWNLRDh1V202YjgzUlhONUtQTjZPdngtSF9YdG5zNV9heU1vODcxbnUwd1BKV2pTcmczVTE?oc=5",
-      "published": "Fri, 04 Dec 2026 06:27:00 GMT",
-      "source": "Вести КАМАЗа",
-      "description": "«Центробанк вполне может и с инфляцией бороться, и экономический рост ускорить. Добиться этого просто» Вести КАМАЗа"
+      "title": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVN2Vll6aU00X3hzS0thRnAwNzlOVXRyWURXcGRhSnlROG0wOW9QR09GbndqdTFRTTRzWk9yQjlDMENFcGdRZ3RGbFRaQjFaQ194RldiY0JOcjZOYmFZa1pETFNadGJxZzhoNWhaZHg5WU54TEI5VnZEOWNZSU9kTzJ4eGxTdzk0WFRzWWRuLWJfYldqZWdZSVQ3bjJpVlRybXNKaDViUUhuQQ?oc=5",
+      "published": "Fri, 04 Dec 2026 04:10:18 GMT",
+      "source": "Движение.ру",
+      "description": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков Движение.ру"
     },
     {
       "category": "Девелоперы и продажи",
@@ -74,28 +138,12 @@
       "description": "Россиянам придется платить за ипотечное жилье в два раза больше URA.RU"
     },
     {
-      "category": "Девелоперы и продажи",
-      "title": "Налог на непроданные квартиры: девелоперы Татарстана опасаются роста расходов, эксперты — роста цен",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUV2V3dvOExMbzgyMEo3SGNqVWlZSTF1ZkhHS29kUUptQ1o1OHRhanpMY2YwaUV1LU52aWNpQ1lBM25hSFJta0FRZ1lXQ1FabVFHSWNZd3VwUTB1OE5jZUF5TTJEeENzUXpUSmV5RW1ucXFnNlRlNl9LZ29FQWhPM2tRRFRQWTFEUzFvRVBhQ29xS1hVVHZMUlRFTkxBNDBHLVk4MWFvdjZMbDgzT01DQzZn0gG6AUFVX3lxTE5lUXp5UllYWDFkMkdpNjVvR192UlZMS1JlcDN1cWs3eDM0MUdJVFRVaHRhUWpTdUUyRGlFUy1JYmNneXZwNDR2aFdhdW41OHpqRnI1MV9QbUNlNGJIaEJkM296OVQtSjVXbGkwYWYteWQ3UDdQeGttdHMtTXhCZHI3dHpZMnlUdlBiY2p1R1hrUDdVMW45RGRuNVhWdEFlVGdsaXRoZTNsaHIyUjEtdTRfb3hyZHVNQ0ZwUQ?oc=5",
-      "published": "Wed, 02 Dec 2026 17:06:11 GMT",
-      "source": "KazanFirst",
-      "description": "Налог на непроданные квартиры: девелоперы Татарстана опасаются роста расходов, эксперты — роста цен KazanFirst"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Семьи, ваш выход: в Москве растет спрос на многокомнатные квартиры, покупатели добиваются скидок до 30%",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oV255RFUwb1p5bnlTZmxmN2J5QXJmNkhGNUZ0MFRobE5FUy1pV3hNM2VoUTFqU1pmM0tkMFhiV3dNV3F3QVVHeWNlZHl2RDE1T25henMwNGhJZFctZS1WQW1ieEstZ3JmOXQ2QXcta2RGXzV4YzNGZnNR?oc=5",
-      "published": "Wed, 02 Dec 2026 10:09:12 GMT",
-      "source": "Novostroy-M",
-      "description": "Семьи, ваш выход: в Москве растет спрос на многокомнатные квартиры, покупатели добиваются скидок до 30% Novostroy-M"
-    },
-    {
       "category": "Экономика России",
-      "title": "Эльвира Набиуллина: ключевая ставка в 21% выполнила свою задачу",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1pzOXhUdk10RUl2MGk4eEhIN3pTNHdsLVYtWm9JU0cwdE80d3dOV2VIRWlOcC14UXdlTC05bDRjQjdkb1JKUkJOaFlld0FWNEw5ZURxUzRtRmxWakkzLXJ4VGUxUXlSY3JMbmVkY1laZEI0aXVpQU41eG5waElzS1NSWFdwTmNMTjhpY1Q1dkpOUQ?oc=5",
-      "published": "Tue, 01 Dec 2026 10:13:00 GMT",
-      "source": "Эксперт",
-      "description": "Эльвира Набиуллина: ключевая ставка в 21% выполнила свою задачу Эксперт"
+      "title": "Набиуллина: ставка в 21% выполнила свою задачу",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3VRQUhVeHBEZ3ZtWTlxRW10d0ppX3JnUlRJSHBSb2V1RlYzTW5weEFsOE1WZEt0bTJxTjM5UTFqc0ZHUFhjQmRWYlRLTDU5TGJYS0ZqY3RJcUtaSmR3eUlMTXZqeGdtQUtpNGN6cEMzTE9feUp0ak5OeG1yR2xCbXlyTWR0a2ttemNBeTVuSVk?oc=5",
+      "published": "Tue, 01 Dec 2026 08:01:58 GMT",
+      "source": "newizv.ru",
+      "description": "Набиуллина: ставка в 21% выполнила свою задачу newizv.ru"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -104,22 +152,6 @@
       "published": "Tue, 01 Dec 2026 07:45:03 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в ноябре Novostroy-M"
-    },
-    {
-      "category": "Ипотека и регулирование",
-      "title": "Адресная ипотека, война с вейпами и дачи без оброка: важное в ноябре",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GYU56RktMaWtqQWk4QzBkOWVmc1dTTUhXNC16SHNEOXhKY1ZMU3pDbHdwS0E2Zk9YX3NSb25tOVY1Njh4TG5YS0RKR2JZdEtuX2lrcDBRS2F4eXlJTDNXbHdkeUUxYXdt0gFzQVVfeXFMTnF3MGlfTGlOb0hoTUJRc0ZxOHAxZVRsbjJZRlNyMVJkSk5yU3huOWxVLUZvS3VSQjUxTEZNdEFrTnVDWjFVRmFvcExDUVVTTGdmX2hDMzNROFVzNnoxSkpaR0pxYUVaTDZrVEhWWXJ4aUdHcw?oc=5",
-      "published": "Mon, 30 Nov 2026 05:07:00 GMT",
-      "source": "dp.ru",
-      "description": "Адресная ипотека, война с вейпами и дачи без оброка: важное в ноябре dp.ru"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Квартира на котловане или почти готовая новостройка: почему скидка в миллион может обернуться переплатой",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVGV0REo5bjU2d2R0Wjl1Wkk2TlFPN0trRm5pTlBNTzZBUUZGdWp3UnFOVnV2UzdfQldTcFFsUXd1U2l4Tlg5dURrZTZUaDhRVXVnMkx4eE9RbnJmUEdRa1ZSeGtkS0hiNThDaW4tRC1yUlc5ZnhGUkx6NHNxQnhkLWxDeXhXX3JJWWhjSDN1R2NTZGMweFIzdll6cFozRXY1YTRPZTNkQmRvWGUtaHF2WEVubEdXXzZtZy1LZ0ZJQkNCR2dxSUJIakd3bHBBcDM4aXE5bnhCanlRaUk?oc=5",
-      "published": "Fri, 27 Nov 2026 08:01:57 GMT",
-      "source": "Всеостройке.рф",
-      "description": "Квартира на котловане или почти готовая новостройка: почему скидка в миллион может обернуться переплатой Всеостройке.рф"
     },
     {
       "category": "Мировая экономика",
@@ -138,36 +170,20 @@
       "description": "Мировая экономика на следующей неделе: Обратите внимание на 5 важных моментов IDNFinancials"
     },
     {
-      "category": "Девелоперы и продажи",
-      "title": "Что происходит на воронежском рынке недвижимости после изменения семейной ипотеки",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbExKRmZjeTNOX3BmcmNMemdYVExhVnJZbmFFc2Zzck85cGVnZHVYQ2NsbmswUnlDQ2I2SVA5ZVh3UW93N0hyRXlNS2lkVkhLX1RqWkRFaUJDUTZwd0wwRFd2ckY5QmF5OXpNY1BQeC0xTWFjeUd1RDBuV1lteTNDOV90R2lhR1FUcVY2b2ptU0twZFRYSzBmRGNoeVJZWDdiWHNKaVNaLUd2QTktQzktektOWFMtbFQ3Z3pjZUlTaVhLajBL?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "TV Губерния",
-      "description": "Что происходит на воронежском рынке недвижимости после изменения семейной ипотеки TV Губерния"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Налог на непроданные квартиры будут платить застройщики в Татарстане",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXRYWDE0Z1JTNnZtMFhfNGhUVHMzNDdaOWhwb2JYWE9fcUpEbG9UYWdSNV9QejBtN0JjeS1qNFluaUs1TE1xRkg1ZDdPQ3dMYTMybDJfTm4wd0F1djZYYlBGcmpFc2NaOXlsMjV5SlRmZElEVDN4dmQ3ejFoZTcwWTVaS3pxeFJGc1dyUmE4bm1sWDZZejl1cGhkMEpVa0RhWmRDOTJRcmR1Z9IBrwFBVV95cUxNYUZXZmRGSXVXMktnTERGbmNtbjhMLUNKNFpka1h4N3FpWHBUUVNaYUxOSkxLNUIwVUhuaEdNQURjaWMyXzNLWWhtMFkwS05NSDY0MHFxcFVFcUgxSmc2S280bzZCTFhKRnRsN0dORnN0SjVoQXlhaHBteUpfNkxLZkhrTjdSVEZvOUc2SUJJaTZYdk9oX0ZNQXdkUDBzeWVFSGRUSDdoeHpfSUF1M3hF?oc=5",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "Журнал Домклик",
-      "description": "Налог на непроданные квартиры будут платить застройщики в Татарстане Журнал Домклик"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Почему квартиры не дешевеют, хотя их никто не покупает",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOXViYWRFbmtBSGw3bWZibWh2bFBFVmNwazVWQ3JLdWpzTk0zdjdJbEVBTUY5S1dfRjJ3cmhBODFfYUFUYUtHLWZSZ1luWlp5VVBuME8tOHRuWV9tbWVsc2E1dFJyQ0J4TU1CY9IBWEFVX3lxTE9YMW5FSU1YeS1KTW1hRTQ1dEpyamJMQmZER3dvZXNEclU0U3l5cHpxOG5rcXQ0VndzaTJWdDlod0J2UkhpVDhSazZQaWlyaXF5bndVblRTcEI?oc=5",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "Хабр",
-      "description": "Почему квартиры не дешевеют, хотя их никто не покупает Хабр"
-    },
-    {
       "category": "Экономика России",
       "title": "Повышение ключевой ставки не исключено – ЦБ РФ",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXZMU3k2V1JYZlF3MGlsZ1JBOG5FeXlYa29XekVqaTloR0FCamhRaUdfNTZJZmdVR3FZeE9XWGk4ejVJamdfVWJ3OWdpWVFhWmpWazY1UGxzeTFBRmlFWjY4QnM2YjhlbU1QSGw1QmZCT0tqVmtiRzVnVzI0Q0pCeGpmb27SAUpBVV95cUxPZ0xHM3A2SkVlWV9makFVVUNVR2V5RFhFcmJiSm1CVjQzMGhtOVBObW1OYmtMM2kyZ1N3N3BOZ2hFWkF0ZEJKM3R0dw?oc=5",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "Вестник Кавказа",
       "description": "Повышение ключевой ставки не исключено – ЦБ РФ Вестник Кавказа"
+    },
+    {
+      "category": "Экономика России",
+      "title": "ЦБ допустил повышение ключевой ставки при отсутствии замедления инфляции",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGJaTFM4NW1WMEdFSzg3SG9sakY3QklVbkVBOTJIa0JoWGJYNjQ0VDcxOTk5aGY3QXNSMnVfa0I4dS1KeE1venlva3dJZk9UQXdvazdqQmd3TXdOb0thOC10U1kwYkpZNnM4bU82NTZRMmlQR21ETGJFaW1wOHJXZWtlTEptVWhER3RJNnVGZDRjVHZ1S1JYQTNTTkl0d3RUM09mdlVJVTI4aVV1aWxrVjdzTjJaQ1E?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Marketpower.pro",
+      "description": "ЦБ допустил повышение ключевой ставки при отсутствии замедления инфляции Marketpower.pro"
     },
     {
       "category": "Экономика России",
@@ -210,14 +226,6 @@
       "description": "Главное за неделю на рынке ипотеки. 6-13 ноября 2026 года ЛюдиИпотеки.рф"
     },
     {
-      "category": "Экономика России",
-      "title": "Догма четырёх процентов против развития страны: в Госдуме Николай Коломейцев указал главе ЦБ на цену завышенной ключевой ставки",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlRk9MWWc5Rm5RMDRjTHAtU0c2YUFZblV6QmRiWkJZdnBkeXFzc29DbjFOR1BabTliTDY5eFI1ZFpRT0sxOEp4dDNxdk4zblJiZUpQZXhwNDBCeDJJbmlv?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "Официальный сайт КПРФ",
-      "description": "Догма четырёх процентов против развития страны: в Госдуме Николай Коломейцев указал главе ЦБ на цену завышенной ключевой ставки Официальный сайт КПРФ"
-    },
-    {
       "category": "Ипотека и регулирование",
       "title": "Семейная ипотека и мошенники: главные темы недели",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RQzJBRXpMVzUtd3dNcVZ2c0h1eWFlejR2QXg3bmZIVzhPSE9vMGFCbzVWZnd0ZGdfNzZyNVowSXJCeXBnME95VWhzM1FfTGJoNHRB?oc=5",
@@ -235,14 +243,6 @@
     },
     {
       "category": "Экономика России",
-      "title": "Доклад Набиуллиной в Госдуме о ДКП на 2027–2029 годы: инфляция, ставка, кредитование, сценарии",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekxIODNsZGVzalZRMzc1RTBUQk9FRHJtZkpXUHM3Mi1fUUN5ZFpIeWE0YW9vcTRSTzV4aHlMY1o0UUNqZHRZdnpuU3ZCYlVJNnVPV2dVOHRBQlhRSHU1RFl3U3lLSzBoaXJtRlNzcGgycUtuaHdWcGhudWxnWHdVbGVpZFg5VDBiTkNLNWNkNmRFRmFGQ19vay1hVzRWMW9RbWww?oc=5",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Доклад Набиуллиной в Госдуме о ДКП на 2027–2029 годы: инфляция, ставка, кредитование, сценарии Финансы Mail"
-    },
-    {
-      "category": "Экономика России",
       "title": "Набиуллина о ключевой ставке, инфляции и рубле: главные заявления главы ЦБ в Госдуме",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnZRRTQ3cHBialV6TW8xYzB1RmkwMkhmQ1BhQXRmdGtJSVN0dFdFellxTXh5cDJxUmp4SDhYZDJfWkladU9WbFNxcWRJVThnQmQxYzNaMURZNDk3MS1yOVlnaV9XZGlieW1yMUFkMGFrdklKUDZNbUZta2VHMmFpb2s2WW00UjZhYzRTc2hDaU5HcDdkX3lDMlFpRkZCZlBIYjN2Y0daOVJqdW9JSE9mVF9aMkJjODdMeHNnYW5GcUdWY2dOMlBCRjhvWldETnJs?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -251,11 +251,11 @@
     },
     {
       "category": "Экономика России",
-      "title": "ЦБ представит Госдуме прогноз ключевой ставки и инфляции на 2027–2029 годы",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLTlObW91aURydHJhWFU1bWlMcGZEMWxrZU01bUpsb2hTU245REZyb0NObUxkeVNKcFM2bWFGbGhSQUpySzFTUlRmcWlaWlRZc3lLUEVORl9DOFdCdVQyb005Z1VXQm53d0pLY0RsQkxuclRXNUVZOTNaWWxDV09HRjVhT2pUWl9hOU1Ka09CNk9jRUlTSjMwcVdtakdPcW1VVFp3NzVleXNnUFpMcjlIVWJqRHAzTXh0Z1N4UUJuX0tFVURnR2ZmMjllQ19lUG1fVGU4ZHViLUMxdw?oc=5",
+      "title": "Доклад Набиуллиной в Госдуме о ДКП на 2027–2029 годы: инфляция, ставка, кредитование, сценарии",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekxIODNsZGVzalZRMzc1RTBUQk9FRHJtZkpXUHM3Mi1fUUN5ZFpIeWE0YW9vcTRSTzV4aHlMY1o0UUNqZHRZdnpuU3ZCYlVJNnVPV2dVOHRBQlhRSHU1RFl3U3lLSzBoaXJtRlNzcGgycUtuaHdWcGhudWxnWHdVbGVpZFg5VDBiTkNLNWNkNmRFRmFGQ19vay1hVzRWMW9RbWww?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "TKS.RU",
-      "description": "ЦБ представит Госдуме прогноз ключевой ставки и инфляции на 2027–2029 годы TKS.RU"
+      "source": "Финансы Mail",
+      "description": "Доклад Набиуллиной в Госдуме о ДКП на 2027–2029 годы: инфляция, ставка, кредитование, сценарии Финансы Mail"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -282,6 +282,14 @@
       "description": "Итоги недели: машино-место по семейной ипотеке и новые правила оценки заемщиков Урбан Медиа"
     },
     {
+      "category": "Ипотека и регулирование",
+      "title": "Почему Минстрой поддержит строительство инфраструктуры для ИЖС",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXzZCc05ueDVrckRWM1o5eVJFYWJ0dmpMRzI4eUxYdDNvWW1JMnJzek5QX1pEME1ueWpQSHJYMTNvTlphUzFCS1otVHo5TFlpT1p3WHBuUHp5b1BUU2VaNmZkc3FZdEpfTC0xOUZCNWhTUkFHeTNuYUNjWkJyckFYS0NMM0VjZGJscFdWSTdJWQ?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "Эксперт",
+      "description": "Почему Минстрой поддержит строительство инфраструктуры для ИЖС Эксперт"
+    },
+    {
       "category": "Мировая экономика",
       "title": "Мировой рынок золота: четыре сценария будущего",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUVPN2pfem03ajIxM2ZhdHd3bS1Dc0x3T09Lbzg0NWQzQVpHSzRSWEVLMnNqMEhMWEFzUFFIcTlXRGNZRFhNdmJpVTdoNGNtSlVFV0U2UGM2SEtEeHR1WlREYXUxMm9VeXJ6MFZKVWEzTTMtYm1XSzVYbFdrUnh5MzJUTXNBdk9adWVHbHVOUXBZVUlFNnIw?oc=5",
@@ -304,6 +312,14 @@
       "published": "Fri, 23 Oct 2026 07:00:00 GMT",
       "source": "Центральный Банк России",
       "description": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых Центральный Банк России"
+    },
+    {
+      "category": "Экономика России",
+      "title": "Почему ЦБ снова сохранил ключевую ставку",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wOTY5cUhid1lQalIxZjNYRWRfWXhqV0s2ZWVjdFJtS2p1dUJIczVZTXhLOUpaS2QtU1pXMFJHQk95QTk3bFhvUmpYcFdEOVJrSVRmS1Itb2E4c2kxS2ZpNzltYy1NWDBFOVE?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "source": "Эксперт",
+      "description": "Почему ЦБ снова сохранил ключевую ставку Эксперт"
     },
     {
       "category": "Мировая экономика",
@@ -363,22 +379,6 @@
     },
     {
       "category": "Экономика России",
-      "title": "Банк России сохранил ключевую ставку на уровне 14%",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTnhyLUk3LXRUZVlMck55UzE2VVVvb3JScGQtWjVDMlM5U1U4RHVvRFU5d3NJSW55MmsyTUNLRVdKVkFkVk5ubjdQNGNSd1I3MHfSAUtBVV95cUxQZFN5SGRsYXh3VHdZME9TMF9lUGtMUUZMNFhILVVrT1ROVV9jSlp3SjExRXA3XzJJOEFDOGR5VElUTVBWam5QOFFTZlE?oc=5",
-      "published": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "source": "Интерфакс",
-      "description": "Банк России сохранил ключевую ставку на уровне 14% Интерфакс"
-    },
-    {
-      "category": "Экономика России",
-      "title": "Что будет с экономикой России в 2027–2029 годах: сценарии Банка России",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUk1GODFtQnhsaFB5TV9TY1dYdDRNTXB3VDFzdmNld0Jka3JZVlVSRVRtWlp3QTJ5Rk1oQWxTMzQtZHlJTDZ5X3RFQ1BpclZaRERYN3FJMVYxNlBEMkYwVHVjd0Q1c2I1UmoyUXFuNzc3VElLNUFDbU1DWUJVUHZnV3M3S3RUUnZ6dEVrOHpuejhMM2Z2aFl1QUQyYUdBdnNKei1z?oc=5",
-      "published": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "source": "SberCIB",
-      "description": "Что будет с экономикой России в 2027–2029 годах: сценарии Банка России SberCIB"
-    },
-    {
-      "category": "Экономика России",
       "title": "Три года жесткой денежной политики значительно ухудшили экономические показатели / Экономика",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nSmdYNU9xTmx5bXctekVxQk9OYng3NUNReG9nQnBqRDZxVVgzYmVfUG5GcW9FUGQwaF9LS05YY0N2M2FWY0N0M19rd3hoM3ZnVEZZQ01faGZRQ1dPUWUzcmJKMlZ1YnlkbFE?oc=5",
       "published": "Tue, 01 Sep 2026 07:00:00 GMT",
@@ -392,14 +392,6 @@
       "published": "Wed, 26 Aug 2026 07:00:00 GMT",
       "source": "TechInsider",
       "description": "Агенты из городов России получат доступ к сервису для работы с новостройками Москвы и области TechInsider"
-    },
-    {
-      "category": "Экономика России",
-      "title": "Почему в России выросла нейтральная процентная ставка и что это значит",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE1WcGMtZ3c4bUhBNUxEZHE1YWZQS0phcnhzZHAyRGRJRWNGV2hrYUNsOXVFRnZ5NVRkR04xNjVncmtBVFduTWxNR0JDNXZxczM3UFJwMWMzTzhUU2QxSVZMV3htS3p2NlFyQWdFT3AyMXhNb09iT0J0WjJjUnJyLXN6bjhmSk5MNDBDU0FETGp1VEZDVWJRS2NRQ1hUOThuU1JZVWlMNEdMUXM?oc=5",
-      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "source": "Forbes.ru",
-      "description": "Почему в России выросла нейтральная процентная ставка и что это значит Forbes.ru"
     },
     {
       "category": "Экономика России",
@@ -459,14 +451,6 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "Объем квартир с отделкой white box в Московской области рухнул на 46%",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0FCM3dzQnpveFNCYTgyZ3BsWmNUODR1ZzFneTk4ZDlwOEpfb2RncFRhMkZ2c2prdFp2TUhzckNQWHJwcGFDLXlwM3A2UHZrYjdtY3ltWnlIQ1ZjVFlIUHlzVjR1VkJHM3RQdmlma21ENlJWRldHNjNoMG9CRFZ3c2N1VjdSeTMyenYzdkdYSU9kdkRwWU9DWC1mdlFQeW5SVlhQMnd3?oc=5",
-      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "source": "Строительная газета",
-      "description": "Объем квартир с отделкой white box в Московской области рухнул на 46% Строительная газета"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
       "title": "Итоги июля: спрос на новостройки стабилизировался, но в «старой» Москве резко снизилась доля ипотеки",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rQm1PMkR5cE1HdTU2YnVGNDRITDBHREEwZ1FMWkFadEgtWlJ4R3VpT1NxY3dZZWpURWdRYTNEWUZibk1Vdkg5d0lWRTFJZ0xiSUZKSkxZcTVScFh1eW5iMlB2SVd6UQ?oc=5",
       "published": "Thu, 06 Aug 2026 07:00:00 GMT",
@@ -496,6 +480,14 @@
       "published": "Tue, 30 Jun 2026 07:00:00 GMT",
       "source": "БИЗНЕС Online — Новости Казани",
       "description": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки БИЗНЕС Online — Новости Казани"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "ЖК \"Гранель Аникеевский\"",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BUTJMMDNIRjNsTzQwcndpTE9Jcy05elhHTzFWaWs3QzFqbTBtblpRNUt1enQ4V2t3TVJRODVyT1VEVVhEaG9Na3lfVE95b1JsNFVDdlhoM3B2bHJxcXdnRmdzYktuMXpHMktMNg?oc=5",
+      "published": "Mon, 29 Jun 2026 14:29:04 GMT",
+      "source": "Домклик",
+      "description": "ЖК \"Гранель Аникеевский\" Домклик"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -538,12 +530,20 @@
       "description": "Стройка столкнется с кризисом при сохранении размера ключевой ставки Московская перспектива"
     },
     {
+      "category": "Ипотека и регулирование",
+      "title": "Власти почти договорились о новых условиях «Семейной ипотеки»",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFQ0eWNraDFhMW41SS1PS3MySDFwWjZiM0JpQ1BUWDhZRjFGSWI4ODZ0bk5ITGhuVWtxdU84R3l1S3k5N2s0ZWdvZlBWbGdjd1EycUp2bF9reTVpWWIzS2Q4VjdmSWw1WXA0N19qd1BOeFdNU0hFZ3RnVk9aRHR6QzlkU0dLa0luV1M4Q3hoX2V2REh1M210RUozM05YcDTSAaQBQVVfeXFMTm0xZjZLNmdzNnFXREhsMGk0aW1ZbGd2eGFyR0RiNUdtZVVOUHdlcHJQOVBkRmJ4U3NsRV9oSlg3b2Z1c0FvaUdxdU42alNSVVN3eFIyLXRiOG4yN2p6RnRvX3RpSFZ3QnFWUHlGbzdqcGFyYlBOUGdNRE1uMy1SS05UNmpwM0lpWUpCTVZwM3QxWW91eGZQRGJSOVVhbDV3N2JBbmw?oc=5",
+      "published": "Wed, 27 May 2026 07:00:00 GMT",
+      "source": "Журнал Домклик",
+      "description": "Власти почти договорились о новых условиях «Семейной ипотеки» Журнал Домклик"
+    },
+    {
       "category": "Недвижимость Москвы и МО",
-      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в мае",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11MlJRZnRuZEwzSFkybzBsNWRYYkdTd3pHbFFEU2VPTkpRakt1S2VxQnlIaG1FOWV4Wl9qMTRsMVJPSHcySEF2c0NXTV96eWZManMxS2ZHNnpvNjkta0JjN3dSZEFBZ2QtUGpr?oc=5",
-      "published": "Mon, 01 Jun 2026 07:03:45 GMT",
-      "source": "Novostroy-M",
-      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в мае Novostroy-M"
+      "title": "ЖК Пригород Лесное",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sdTIxbUpMai1NbS1ZSEpWVHg1NmtzZlY4Njh0ekgwUWZmQUdmQWc3Sndody1CN0dnM1A2N2NGV1JBT3dhQ3BsYnBXcm93OW1YMExldTY3blkxdG9FWGFFYWdR?oc=5",
+      "published": "Wed, 18 Mar 2026 06:41:37 GMT",
+      "source": "Домклик",
+      "description": "ЖК Пригород Лесное Домклик"
     },
     {
       "category": "Ипотека и регулирование",
@@ -554,12 +554,12 @@
       "description": "Утвержден порядок взаимодействия организаций ЖКХ с собственниками недвижимости через мессенджер MAX Consultant.ru"
     },
     {
-      "category": "Ипотека и регулирование",
-      "title": "Как льготная ипотека навредила рынку недвижимости: 5 аргументов от экономистов",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XV3VrM2Z4NW1VQWI4QjU3V2ZFYmVXNnVaQ0NFLVNnUXktVnZaSXRoQ1lWQko5Mkh0SGgzUEdnWlQ1V0QzUEpYYjVleEY?oc=5",
-      "published": "Wed, 04 Feb 2026 08:00:00 GMT",
-      "source": "Т—Ж",
-      "description": "Как льготная ипотека навредила рынку недвижимости: 5 аргументов от экономистов Т—Ж"
+      "category": "Мировая экономика",
+      "title": "Неопределенность как новый тариф: цена для мировой экономики | Новости ООН",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJcGVXd2pRTkFWRzRMLXZ6WU1aZEd4elczVUhibGx1R09jU0dOOXZKdmhmTGI2MXpYak14SFYxZDRmSThGZHlyNUpvOUFyZDlRTlJrbEZFUQ?oc=5",
+      "published": "Tue, 02 Sep 2025 07:00:00 GMT",
+      "source": "UN News",
+      "description": "Неопределенность как новый тариф: цена для мировой экономики | Новости ООН UN News"
     }
   ]
 }
