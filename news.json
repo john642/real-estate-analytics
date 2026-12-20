@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T12:15:08.612976+00:00",
+  "updated_at": "2026-12-20T17:24:29.272510+00:00",
   "items": [
+    {
+      "category": "Экономика России",
+      "title": "Ставка снизилась, деньги подорожали: экономика дорогих кредитов в России",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2M3Tmw1U1FpTmNTM0FoaWNuNWdGMkhFZkM1djZWLWVkcU1PVFJ1bm03T0FaSFM5LTRXRlhaRXE3T19IOF9uQnVIQ3hYUm03cWtlVEZuWEFOVHY2c19wd3BXYTFmbW1pSG9TOUdaVE1ZM2dPZGxweVdDeU5VLVQ0dzRvUS10dw?oc=5",
+      "published": "Sun, 20 Dec 2026 15:08:41 GMT",
+      "source": "Новости Севастополя",
+      "description": "Ставка снизилась, деньги подорожали: экономика дорогих кредитов в России Новости Севастополя"
+    },
     {
       "category": "Девелоперы и продажи",
       "title": "Стало известно, сколько россиян решают купить жилье еще до общения с застройщиком",
@@ -48,6 +56,14 @@
       "published": "Sat, 19 Dec 2026 01:45:24 GMT",
       "source": "Вестник Кавказа",
       "description": "ЦБ РФ третий раз подряд сохранил ключевую ставку на уровне 14% Вестник Кавказа"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Загрузка продаж в новостройках: как застройщики ищут покупателя",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQy1oNDRCRThOUldDdllsb3RXMUxWQm9uNl9pNzZOYWUzTUV5bHlsUWlqNHExNnl4Z19fSkRnNDJKQlhJX3BjakwxVXVNbHBTcU5BMkJGNVgybUpNVl8tTGZrYXY0dUhhb1RVaFFXSkhnS0FHaFFWdk8zVXFEcWxCNmFWNkJVbGd3RVZnZXFDYXVWQmZodHdOX2kzMXVMNUctdUhVRlNkS3hyeXJ1SHdIb2J5ZDRyS2xJS0E0dHRKUGdBU196Z3c?oc=5",
+      "published": "Fri, 18 Dec 2026 16:18:11 GMT",
+      "source": "АЛЛЕ Недвижимость",
+      "description": "Загрузка продаж в новостройках: как застройщики ищут покупателя АЛЛЕ Недвижимость"
     },
     {
       "category": "Экономика России",
@@ -112,6 +128,14 @@
       "published": "Fri, 18 Dec 2026 10:30:11 GMT",
       "source": "Frank Media",
       "description": "Россия входит в 2027 год с ключевой ставкой 14%: почему ЦБ продолжил держать паузу Frank Media"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Барнаульский застройщик предлагает беспроцентную рассрочку и спецпрограммы по ипотеке",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54ODNyOUtsTG1lMTFUMnFyYmY4TGxjYUpxYVVfdGxJZUtyUXJjNUpRSjdMcXR2SEstNEZGTWFkZV91dzRlUEFkNnV2TQ?oc=5",
+      "published": "Fri, 18 Dec 2026 08:29:00 GMT",
+      "source": "Банкфакс",
+      "description": "Барнаульский застройщик предлагает беспроцентную рассрочку и спецпрограммы по ипотеке Банкфакс"
     },
     {
       "category": "Девелоперы и продажи",
@@ -218,14 +242,6 @@
       "description": "Росстат: ввод многоквартирных домов застройщиками в Новосибирской области за январь 2023 года вырос на 134,9% (графики) Единый ресурс застройщиков"
     },
     {
-      "category": "Девелоперы и продажи",
-      "title": "Ипотека упала почти вдвое. Когда подешевеют квартиры? Обзор рынка жилья за 14 декабря",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZS2pBSlp1TUZucHNmVk50MVJHazRpVG5Ob3dXcEN4WVJma2ZESEJ4WmFsVkM0VEhyUTJCUkp6QmFLZFVoMEJNbVI4ZXBKUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 16:24:00 GMT",
-      "source": "Smart-Lab",
-      "description": "Ипотека упала почти вдвое. Когда подешевеют квартиры? Обзор рынка жилья за 14 декабря Smart-Lab"
-    },
-    {
       "category": "Экономика России",
       "title": "Ключевая ставка ЦБ в 2027 году: новый прогноз по инфляции",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzNwdlFhUUx4bnVTN2dhN2hqRzZUSEl4WWVmTU91LXg5RGNhcVpCSFVWSHMzQ3R2WXVKT0lYT3BCYW95cVdTVlNPZ0JHeE02VndWOTFMVGw1Y0pST3NsajdNaDNyY2tOVGVtbEpLZHJhMThDSTVUNF85RnhWaHhJaWJlWUVxdw?oc=5",
@@ -248,14 +264,6 @@
       "published": "Mon, 14 Dec 2026 09:36:00 GMT",
       "source": "Abireg.ru",
       "description": "Липецкий минстрой сообщил об уголовном деле по жалобам семей на недостроенные дома Abireg.ru"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "«Мы пересекли черту»: девелопер о том, как изменится рынок недвижимости в 2027 году",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lcjZCLVExenMzYTYwcFk2WWNPTDRXeTJtUmQwcEZCUTNBWl9yR2c4MDZfSWhLRjVIRTh3WnNWMHFReEJZR244RWVJX196WUlvNkt1SWVORm1WcS1UclFvNEZEelYwRzQtT0N4bVJOMVh0cms?oc=5",
-      "published": "Mon, 14 Dec 2026 05:30:29 GMT",
-      "source": "66.ру",
-      "description": "«Мы пересекли черту»: девелопер о том, как изменится рынок недвижимости в 2027 году 66.ру"
     },
     {
       "category": "Ипотека и регулирование",
@@ -370,14 +378,6 @@
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в октябре Novostroy-M"
     },
     {
-      "category": "Экономика России",
-      "title": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10aEo1TWpxQmtFMkR3RDI2dDNVSi1QWnNabnFsOGVNdkJfSzkwaDQ4TEJsR3YyNEJMOUhwMlpwNFc4YkgxbDIzbEVWcjZVTEpfMlc4c2Fwb1dycFpaRm9lV3dVdXNhMEE?oc=5",
-      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "source": "Центральный Банк России",
-      "description": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых Центральный Банк России"
-    },
-    {
       "category": "Мировая экономика",
       "title": "Западные рынки падают: что происходит в мировой экономике",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGs5NnptMTFnWWdETTR6anYtTEZxUW5LNGN3a0xfRnp0TFZGRGxFVFI4bDFRUVVFN1lCVnoyenRRRWVxa2hpcFJueVRtVmRYRDdVRHhBZlFBcXFSLW4tRVpqVHZJbzRZeGExNGVpRWcyQUQ1QnhOTnctc052Rmpua18tOGxzcDFBSlk1QURKUjhlQUh3WjFV?oc=5",
@@ -403,14 +403,6 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "Московские застройщики сократили выручку от продаж жилья на 10%",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbzJrbUYyeUxKekN5eHI2M3U1T0ZzbE13MXhoX3dfeHRBUXNqek9YaWdPeFVWUDNINXBBU1dsTmFycGlnbXVqSDlGckZIQUs5MGlCa0NkTWdKR3c1NWRqUjE1QUJKdnVyMkl4Ukw4b1pXZlhfX0V6d1BCREtYNUZuXzJXWng4cDkyMmw2YWhqcEk0d1dqeElDTWJ0NUliV24yQkVoTHF0aUtsSDNq?oc=5",
-      "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Московские застройщики сократили выручку от продаж жилья на 10% Финансы Mail"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
       "title": "Доля нераспроданных квартир в готовых новостройках Москвы и области приблизилась к 20%",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhak4yc251TUt2bzBaQ3JUVnJnRl9QR1J3NW1TX2ttVWVsWnZkS3FDR1Q0emEyRjZ0Qk1Tc0k3Rmc5THA4VExRR3AwaGZudGdQUGRvNjB0Nk9GRTNLWWM1d0xYZnlqVXpoYW9CTXpuUDI?oc=5",
       "published": "Thu, 01 Oct 2026 07:00:00 GMT",
@@ -424,6 +416,14 @@
       "published": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в сентябре Novostroy-M"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Предложение квартир в полностью сданных новостройках Московского региона достигло рекордных 19,5%",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGFiMkZxRkxJXzVkd29VYkpwY3NYV2JycVF3a0o3WlprU3VybGxSeUF5Y0VCSWpnWVRUcjVpRE0zQnB4V2VUNGs0X0RiU29pS1NZVER4SmVrSVdFMDNRNVdKWFY3b1B3eFNQcEFRX3Q5V1BRMTh5M1pXTW5qZ3hHSGFQdzZpZWhfSjZPZ2xTWjFKOVJ6MVpBa2x1WmFac2J6YzRwdTdzeEJmYWZic3BfZGpjSkg1MXFUbWZqZnVsMll5WUgyZ1Roekg3RF94YWF2bGc?oc=5",
+      "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "source": "Строительство.RU",
+      "description": "Предложение квартир в полностью сданных новостройках Московского региона достигло рекордных 19,5% Строительство.RU"
     },
     {
       "category": "Недвижимость Москвы и МО",
