@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:24:29.272510+00:00",
+  "updated_at": "2026-12-20T21:36:31.317160+00:00",
   "items": [
     {
       "category": "Экономика России",
@@ -128,14 +128,6 @@
       "published": "Fri, 18 Dec 2026 10:30:11 GMT",
       "source": "Frank Media",
       "description": "Россия входит в 2027 год с ключевой ставкой 14%: почему ЦБ продолжил держать паузу Frank Media"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Барнаульский застройщик предлагает беспроцентную рассрочку и спецпрограммы по ипотеке",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54ODNyOUtsTG1lMTFUMnFyYmY4TGxjYUpxYVVfdGxJZUtyUXJjNUpRSjdMcXR2SEstNEZGTWFkZV91dzRlUEFkNnV2TQ?oc=5",
-      "published": "Fri, 18 Dec 2026 08:29:00 GMT",
-      "source": "Банкфакс",
-      "description": "Барнаульский застройщик предлагает беспроцентную рассрочку и спецпрограммы по ипотеке Банкфакс"
     },
     {
       "category": "Девелоперы и продажи",
@@ -272,6 +264,14 @@
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
       "source": "Frank Media",
       "description": "Почему жилье в России становится все менее доступным, несмотря на льготную ипотеку Frank Media"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVN2Vll6aU00X3hzS0thRnAwNzlOVXRyWURXcGRhSnlROG0wOW9QR09GbndqdTFRTTRzWk9yQjlDMENFcGdRZ3RGbFRaQjFaQ194RldiY0JOcjZOYmFZa1pETFNadGJxZzhoNWhaZHg5WU54TEI5VnZEOWNZSU9kTzJ4eGxTdzk0WFRzWWRuLWJfYldqZWdZSVQ3bjJpVlRybXNKaDViUUhuQQ?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Движение.ру",
+      "description": "Нераспроданные новостройки Москвы: прогнозы на 2027 год и судьба остатков Движение.ру"
     },
     {
       "category": "Девелоперы и продажи",
@@ -419,14 +419,6 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "Предложение квартир в полностью сданных новостройках Московского региона достигло рекордных 19,5%",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGFiMkZxRkxJXzVkd29VYkpwY3NYV2JycVF3a0o3WlprU3VybGxSeUF5Y0VCSWpnWVRUcjVpRE0zQnB4V2VUNGs0X0RiU29pS1NZVER4SmVrSVdFMDNRNVdKWFY3b1B3eFNQcEFRX3Q5V1BRMTh5M1pXTW5qZ3hHSGFQdzZpZWhfSjZPZ2xTWjFKOVJ6MVpBa2x1WmFac2J6YzRwdTdzeEJmYWZic3BfZGpjSkg1MXFUbWZqZnVsMll5WUgyZ1Roekg3RF94YWF2bGc?oc=5",
-      "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "Строительство.RU",
-      "description": "Предложение квартир в полностью сданных новостройках Московского региона достигло рекордных 19,5% Строительство.RU"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
       "title": "Итоги августа: спад продаж новостроек привел к сокращению выручки застройщиков на 22%",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PQUR1d3ZqVTNBUnpFRnFNT1BIdzJJV2JpLWxlanI2NFczYlhMbXlxLURHeVZudkhjYXJZcmZESFdOaDg5Ulk2N2hTaW5mT3JNeU1qM2JselpsTENfV3NOVTZaYw?oc=5",
       "published": "Mon, 07 Sep 2026 07:00:00 GMT",
@@ -482,14 +474,6 @@
       "description": "Долги есть, а дома нет. Нина Останина требует реальной защиты для жертв недобросовестных подрядчиков Официальный сайт КПРФ"
     },
     {
-      "category": "Ипотека и регулирование",
-      "title": "Минстрой о ситуации с жильем: Файзуллин рассказал про рост кредитов на вторичку и цены на недвижимость",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUdzRmxTUEFpdGl1SkZ0MWd6Zzc5MDNDYVU2Q2xLMWVRU0dFVW5CS2xqQW1lb2ZDVkZtb1lrdHdnVi1SM3pnY3VhV3BoNF83dHF0OTZ4SmoyTElmdzhvVU5acURKenlxWVhLZE11di1HRHJyUlhtMmdSdDRhMVdfa2dGZ3QyRi1FNWJ5bVhWcXY2MWFMSjlhOHlTV251SUk0d0JUTg?oc=5",
-      "published": "Wed, 12 Aug 2026 07:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Минстрой о ситуации с жильем: Файзуллин рассказал про рост кредитов на вторичку и цены на недвижимость Финансы Mail"
-    },
-    {
       "category": "Недвижимость Москвы и МО",
       "title": "Объем квартир с отделкой white box в Московской области рухнул на 46%",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0FCM3dzQnpveFNCYTgyZ3BsWmNUODR1ZzFneTk4ZDlwOEpfb2RncFRhMkZ2c2prdFp2TUhzckNQWHJwcGFDLXlwM3A2UHZrYjdtY3ltWnlIQ1ZjVFlIUHlzVjR1VkJHM3RQdmlma21ENlJWRldHNjNoMG9CRFZ3c2N1VjdSeTMyenYzdkdYSU9kdkRwWU9DWC1mdlFQeW5SVlhQMnd3?oc=5",
@@ -520,6 +504,14 @@
       "published": "Tue, 28 Jul 2026 07:00:00 GMT",
       "source": "skillbox.ru",
       "description": "Экономические вузы Москвы: рассказываем о программах, стоимости и условиях обучения skillbox.ru"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYms4Qm5qamt3V04wQXV0WGZISElXV05CenNXUWs5eGlPQTRDQ05NbEJsR3Y1bExpMjJFcnpadE1LUjF6aXV6akYySnZlNzVUeUthQXNfNFQwWW5zVU1OQVYtNUlOQ08wYm91bg?oc=5",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне Novostroy-M"
     },
     {
       "category": "Ипотека и регулирование",
@@ -560,6 +552,14 @@
       "published": "Wed, 10 Jun 2026 07:00:00 GMT",
       "source": "Московская перспектива",
       "description": "Стройка столкнется с кризисом при сохранении размера ключевой ставки Московская перспектива"
+    },
+    {
+      "category": "Мировая экономика",
+      "title": "Почему экономике США грозит резкий переход к затяжному risk-off режиму",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjlvVmdjRml3dk1lMXJtRWJHRVVmQ2FhLU9yYzdxXzFhV1RWVG5JbU1Qam1kQmVlNzQ4ZFdBd1dmLVoyQ0Y3bzBRS0FxVHRlRjR2bGN4SzhyNXFzc0J0ZkJHdnhEc3duOHZURlh6TnhnLTR1YnZoVFM0eGFhYlUteFdvemdMNmM1YUxZd3NLd2ZBUW1icnlQdVBBM3J5UDd1emhsQUpxTGdVRVlTYXUxdnZfaHZJZEFyWFhzVzBHa3c?oc=5",
+      "published": "Sun, 17 May 2026 10:11:23 GMT",
+      "source": "Эксперт",
+      "description": "Почему экономике США грозит резкий переход к затяжному risk-off режиму Эксперт"
     }
   ]
 }
