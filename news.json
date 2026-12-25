@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:45:46.937076+00:00",
+  "updated_at": "2026-12-25T22:54:19.861057+00:00",
   "items": [
     {
       "category": "Девелоперы и продажи",
@@ -250,14 +250,6 @@
       "description": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год Финансы Mail"
     },
     {
-      "category": "Недвижимость Москвы и МО",
-      "title": "Налог на непроданные квартиры: где действует, сколько платят застройщики и как это влияет на рынок жилья",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0tubFdUNW15c1g5ZXBNMzdSYXRMWFBBNFhBMjlOSHdKbzMzWWhOOFRuZ2U3M0YzY2VoN29jNjluUGtWSEhEUlBnaExfTEpyWXJ0N1oxWkNiNDZBQldRb2FGYkV6ZHpMclpkR1JVS05WdXVyZGpzQmtCa2xGeWYyN2RhLVZIaEt1X2FBUlJiWmlCTEg0UWVSUFFsVW1BYjZVbXJ1ZW1TdFU?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Налог на непроданные квартиры: где действует, сколько платят застройщики и как это влияет на рынок жилья Финансы Mail"
-    },
-    {
       "category": "Мировая экономика",
       "title": "XI Международный форум Финансового университета: новая мировая экономика и финансовый суверенитет России",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTR5NVAyd1RHMWh5Z2ptaGtFMTZ3U3hQSDkwY0M4WWl4QXdMbExnZVMzcEtHbVhMNVJ5NTNyRUR4ZXBzVGlneGtDZHN1cWgzSnpsbDZSaHB4Z1AzajJYTXJCb05oSl9rMVhxZmV4d2tMZ0FUTVNnWjBTREpBVHRrVVdwejBvNC1ZanIwY0NVbHlaLV82aGhHa2JueWR2bGEzYUxPRlRXMkJWOXdveDFDNnNxTEZKUFhhZlpBRHNndzZocjFqWHU4OUIyWEhSZG5yeS1sR2lnVnN4RHdCNVVmYUJ6VHR5NXJaNURCeWNB?oc=5",
@@ -304,30 +296,6 @@
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "source": "Novostroy-M",
       "description": "Что будет с ценами на новостройки после изменения семейной ипотеки Novostroy-M"
-    },
-    {
-      "category": "Мировая экономика",
-      "title": "Глава Агентства выступила на Конгрессе финансистов Казахстана",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSzNRcWlISTR6ZlNzRE9vY0VfZUxXYnl0RjhldUg1bElLWUhwazBqeFliZG00bWVCS2kwaS1odVg2bjU2SS1qYmRfVXhIY1A4RmdiY0lSNVhDOG9YVXY4ZDFGN1BnMXp5NGpCUGtuT0o?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "GOV.KZ",
-      "description": "Глава Агентства выступила на Конгрессе финансистов Казахстана GOV.KZ"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "Запуски новостроек в Москве за год снизились вдвое – новости на сайте Novostroy-M.ru",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WWFNNE9oc1NFV2lYb3Z6bE0wX3hXcktSbm45SkZJaTI1QThRUGp6OVdTVzhuVk9wVUVadjFCS1VuSlpEMzRmZjRVQzRmS1FZVmZwRlRyMDFOWVFrMmRVSUFLU1NGWDI4LVlPY2t2NA?oc=5",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "Запуски новостроек в Москве за год снизились вдвое – новости на сайте Novostroy-M.ru Novostroy-M"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "В октябре в Московском регионе снизился спрос на новостройки и ипотеку – новости на сайте Novostroy-M.ru",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNEp5V0VhZVoxYmFWOVljYmtnUm1NXzFzNFNpX1Vpb1piYWpPZFZaVDVWdlUybXh5alk2cjdvQklfX1ZadE1CN0QwbVY1eHhIM3R3YTZnMmJGc2FZdW54aXhrdDVwOXNzeEE?oc=5",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "В октябре в Московском регионе снизился спрос на новостройки и ипотеку – новости на сайте Novostroy-M.ru Novostroy-M"
     },
     {
       "category": "Ипотека и регулирование",
@@ -427,6 +395,14 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
+      "title": "Итоги августа: спад продаж новостроек привел к сокращению выручки застройщиков на 22%",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PQUR1d3ZqVTNBUnpFRnFNT1BIdzJJV2JpLWxlanI2NFczYlhMbXlxLURHeVZudkhjYXJZcmZESFdOaDg5Ulk2N2hTaW5mT3JNeU1qM2JselpsTENfV3NOVTZaYw?oc=5",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Итоги августа: спад продаж новостроек привел к сокращению выручки застройщиков на 22% Novostroy-M"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
       "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в августе",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VTRLSEQ4MndBVEZma255a0xLWlYwdUFWRnVQZ1V0cDBucEZnNEJVTTh3U3VCQkFDTVdVSlNRRXdkUEdRN0p4TURVWWtacXBIY1VoNXRRWlFYajR3bkI5U3hHUHRTYjd0cHRNVWZjVQ?oc=5",
       "published": "Tue, 01 Sep 2026 07:00:00 GMT",
@@ -475,14 +451,6 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "Объем квартир с отделкой white box в Московской области рухнул на 46%",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0FCM3dzQnpveFNCYTgyZ3BsWmNUODR1ZzFneTk4ZDlwOEpfb2RncFRhMkZ2c2prdFp2TUhzckNQWHJwcGFDLXlwM3A2UHZrYjdtY3ltWnlIQ1ZjVFlIUHlzVjR1VkJHM3RQdmlma21ENlJWRldHNjNoMG9CRFZ3c2N1VjdSeTMyenYzdkdYSU9kdkRwWU9DWC1mdlFQeW5SVlhQMnd3?oc=5",
-      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "source": "Строительная газета",
-      "description": "Объем квартир с отделкой white box в Московской области рухнул на 46% Строительная газета"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
       "title": "Итоги июля: спрос на новостройки стабилизировался, но в «старой» Москве резко снизилась доля ипотеки",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rQm1PMkR5cE1HdTU2YnVGNDRITDBHREEwZ1FMWkFadEgtWlJ4R3VpT1NxY3dZZWpURWdRYTNEWUZibk1Vdkg5d0lWRTFJZ0xiSUZKSkxZcTVScFh1eW5iMlB2SVd6UQ?oc=5",
       "published": "Thu, 06 Aug 2026 07:00:00 GMT",
@@ -506,12 +474,28 @@
       "description": "Экономические вузы Москвы: рассказываем о программах, стоимости и условиях обучения skillbox.ru"
     },
     {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Определены самые покупаемые новостройки Москвы и Подмосковья в июне – новости на сайте Novostroy-M.ru",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZVMwRDV5eHJjMkZxQWNQVXRYelJQOFJzOXNnY09CU3RZaTFfZjNVcjJmQWZGVzFHdktLUm8yV29rZGZOVlJ4T2tpaldvYVlackc1c2J6eEhTZllQeWdnd01BczhZWTBiOGZFWTRIUEFMRU5TbjM5emZzcHBrdG8?oc=5",
+      "published": "Mon, 20 Jul 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Определены самые покупаемые новостройки Москвы и Подмосковья в июне – новости на сайте Novostroy-M.ru Novostroy-M"
+    },
+    {
       "category": "Мировая экономика",
       "title": "Экономика Японии оказалась на краю пропасти",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGc5Nm1FNUMzRW9sN2NCd3RsbG9VUllYMUF2V3IxRnVQUTFtcnBHN3d2cnBVcEVicEpKTi1EWmdNRW1IRi1zYkpXclpzTnlfeXdrbHM3ZjdYREZVZjZwMDl3c2tWYTJWcENzWDhCYnJxanhacXhoX1VjQk5BV1E5eU9pODladUVVYjRkaUx0VE5BQkx1MlE?oc=5",
       "published": "Fri, 10 Jul 2026 12:13:20 GMT",
       "source": "Эксперт",
       "description": "Экономика Японии оказалась на краю пропасти Эксперт"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYms4Qm5qamt3V04wQXV0WGZISElXV05CenNXUWs5eGlPQTRDQ05NbEJsR3Y1bExpMjJFcnpadE1LUjF6aXV6akYySnZlNzVUeUthQXNfNFQwWW5zVU1OQVYtNUlOQ08wYm91bg?oc=5",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне Novostroy-M"
     },
     {
       "category": "Ипотека и регулирование",
@@ -531,14 +515,6 @@
     },
     {
       "category": "Ипотека и регулирование",
-      "title": "Минстрой хочет забрать деньги граждан у банков — ЦБ говорит «нет»",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlpcXR3ek1UVzJsRnFMVnozLWd6bTBoNjhfM253RHduSHM1YlhpcWZmUTgzY0hnYWQ3OE9lTG1sZWwtQUJ5RkwwQnA5SDdTNDhqVUtjd2M0YlZxdWJxMXRzZnpKRFc1RTVZQlFLM3BzUGp5YXlwSWtXQnpmbnlZTmhPLVFuRGZCTkN2VGNRZ3ZaWEU?oc=5",
-      "published": "Sat, 20 Jun 2026 07:00:00 GMT",
-      "source": "ruinformer.com",
-      "description": "Минстрой хочет забрать деньги граждан у банков — ЦБ говорит «нет» ruinformer.com"
-    },
-    {
-      "category": "Ипотека и регулирование",
       "title": "Новые ставки по «Семейной ипотеке» станут известны в ближайшие дни",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXR5WkNnY0xVVjFRRjFCcUp2ekdnRDM5dF9OdkowUURFcnFQTjZHczllenl2NW5yYmIxTHo5bDFUemVOLWpGMnNtTFBqX3NYbHlYVGhLSGItcHVTZE04aG03LVZHUUtENWktVHN6U0tUZlVSZ1Z4MXRDVzBKajBxRTdSQndfOXpHQUlmS2hzLXltTHhUVzByNDZEUEpuWHBqRkh0enlrdw?oc=5",
       "published": "Fri, 19 Jun 2026 07:00:00 GMT",
@@ -554,12 +530,36 @@
       "description": "Минстрой: правила семейной ипотеки изменятся с 1 июля Эксперт"
     },
     {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Застройщики не могут распродать почти треть нового жилья",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1JkcVE3dHdFTUIzRlVoWlpLazdpTXZJM3NYTmVvVzU0T250Q0FibmVzZWxCS3FCcGZ1bjRnTUxIMUIwa1Z0ak41YUVSLTRIM2p3TXpuWG5BSUozSzdZSmN0cTVPeXFoVDFROVZTLXJ6VzVlbXZnSFZhSnIyeVdUOXUwZkNRcUxFS2laV2RWU1ItMHpPQ1E?oc=5",
+      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "source": "Московская перспектива",
+      "description": "Застройщики не могут распродать почти треть нового жилья Московская перспектива"
+    },
+    {
       "category": "Ипотека и регулирование",
       "title": "Стройка столкнется с кризисом при сохранении размера ключевой ставки",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjVtZmx5LTE2clFvZ0hPTUNUeXgtMnk3QTd6bGNXOVpIT09rRnJQSlBFNW5oMUtCTVJaeHlzYnQ0c1NxSGJUVnRsMGtqc3VNeTRLdW9Lak9xZDdFeC0tZTZhSWc4VFRpT01oRUt2LUp3dUtRbUpsb3pCWkYxbzhYek5SLUJBYVhIZndTakFMYXhwVUVKaHhvZ1ZKWG9PWDdnTE1V?oc=5",
       "published": "Wed, 10 Jun 2026 07:00:00 GMT",
       "source": "Московская перспектива",
       "description": "Стройка столкнется с кризисом при сохранении размера ключевой ставки Московская перспектива"
+    },
+    {
+      "category": "Мировая экономика",
+      "title": "Как финансовые спекулянты подчинили мировую экономику",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEQ3FqMGJsTHhLdlZwbmpqM1BpLV85QnhPVTkzMWNqVE5lUXRuMzRFN2lYMGRXbUo3T3h4ODZFcnBhWVZGZmJRZ1VuMzVld3BCT2c?oc=5",
+      "published": "Fri, 15 May 2026 07:00:00 GMT",
+      "source": "doxa.team",
+      "description": "Как финансовые спекулянты подчинили мировую экономику doxa.team"
+    },
+    {
+      "category": "Мировая экономика",
+      "title": "Мировая экономика в тени войны",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmdwcWtCWlIxWmFSdEh4NS02bFNyQ09GWEVvRERCU2NYSTdFOFJTWGNMV09ET0NiWXE2dnNJVUVncl9rVGJ4YUN0eFN0U0tTM0ExZWhraVhxcW9QLVJfTEFkQXFQQVBhVnFGdlI5R2lQZTkzaTJNYWoxY3A0eEM0clpCNmJBazR5QThzemZuTncyVTN1T3c?oc=5",
+      "published": "Wed, 01 Apr 2026 07:00:00 GMT",
+      "source": "International Monetary Fund | IMF",
+      "description": "Мировая экономика в тени войны International Monetary Fund | IMF"
     }
   ]
 }
