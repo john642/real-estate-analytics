@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:54:19.861057+00:00",
+  "updated_at": "2026-12-26T13:01:44.140306+00:00",
   "items": [
     {
       "category": "Девелоперы и продажи",
@@ -8,14 +8,6 @@
       "published": "Fri, 25 Dec 2026 13:32:38 GMT",
       "source": "Новости Севастополя",
       "description": "Рынок новостроек России в 2026 году: ипотека, долги застройщиков и прогноз на 2027 год Новости Севастополя"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "ТОП-10 девелоперов Крыма — 2026: рейтинг «ИНФОРМЕРа» по широте строительного портфеля",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqNnM1VzJjbFJvbEFvVEcya1paNlFyUXpkZ1NCbjJoQTRlZlVCQU9qX3MySWViWm9lZ3dLLWtxUHVDeUp6WlhoYWU1c1hRTmpQal9Ec1NHQm1UWFk1Zi05dDNURnM3WF9yZk5nc0kzYWtxSmc?oc=5",
-      "published": "Fri, 25 Dec 2026 13:05:53 GMT",
-      "source": "Новости Севастополя",
-      "description": "ТОП-10 девелоперов Крыма — 2026: рейтинг «ИНФОРМЕРа» по широте строительного портфеля Новости Севастополя"
     },
     {
       "category": "Девелоперы и продажи",
@@ -32,6 +24,14 @@
       "published": "Fri, 25 Dec 2026 03:17:55 GMT",
       "source": "Эксперт",
       "description": "Почему ЦБ снова сохранил ключевую ставку Эксперт"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Отмена семейной ипотеки и перекос спроса. Главные события рынка недвижимости — 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUx2eUNSLVR0YkdxeFF3NF9Uam9sZFhnV2xtcjRuSUZuTzM0bkJKSEMwWEMzZVQwbnVIRHQwem9UQ3ROZWNnTFd1VUVhbFh5VmJUemZ0Wm45WXFoYmthT2U3SV9sZGhYaGNzdUd4YnVuYjRXVVM2ZHVSZVkwZ2pxTmZ3TjlwRXM0cnNWWUVSREFVdnRTbTZkMGU2R0R2ejE5cnlRcGVTcDFGalpxWjlJRGw2VDbSAUtBVV95cUxNaFh1MkpnUE5PX2FoSFlQc3BWRS12eXBRRTFRVlM1eWh3cFZNQWVMeF8wWjdYYXlQWWRnUzZpdVJJSEdDV2ZJVDVIZTg?oc=5",
+      "published": "Fri, 25 Dec 2026 02:15:00 GMT",
+      "source": "Амител",
+      "description": "Отмена семейной ипотеки и перекос спроса. Главные события рынка недвижимости — 2026 Амител"
     },
     {
       "category": "Девелоперы и продажи",
@@ -56,6 +56,14 @@
       "published": "Thu, 24 Dec 2026 11:18:23 GMT",
       "source": "ruinformer.com",
       "description": "Вторичное жильё перехватывает спрос: итоги рынка недвижимости России в 2026 году ruinformer.com"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Неустойки застройщиков отложат до 2029 года: что изменится для покупателей квартир",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3IxZHdsaEtNdmlNNktCRmYtZUpJMHU5SnRpeFA2MkNWVGFwOW11TTh4X3JGMm5RVkhoOXhHYzZTRnEzdkpYTEZUZWQ3cFJzUFdVTk82UG1MLVdEUlFPRzJyRWdLY3FLU1ZoMm1Kd05Ibl9qWnBzYlVDbkZMeTNkSGViWDN6WXVydXotNUgwRzVIZno5dDY0?oc=5",
+      "published": "Thu, 24 Dec 2026 10:17:29 GMT",
+      "source": "Новости Севастополя",
+      "description": "Неустойки застройщиков отложат до 2029 года: что изменится для покупателей квартир Новости Севастополя"
     },
     {
       "category": "Девелоперы и продажи",
@@ -136,14 +144,6 @@
       "published": "Mon, 21 Dec 2026 14:41:30 GMT",
       "source": "Novostroy-M",
       "description": "Время – деньги: покупатели новостроек не хотят ждать ключи годами и выбирают уже сданные дома Novostroy-M"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Новая реальность рынка жилья: итоги 2026 года и прогнозы девелоперов на 2027-й",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY25DYUNYVjJGRkhfQS0xTENUTHotWnpGSkJWZzVEVWxfTWJ6TFpRYmxSRVpvdHo3OFkwNXVXSzI3a1dLeEpSZF9nNlpMZUZSMGRNaWZQWWJ6aUpJaG5wNDN1OWV5VGttOU5XWmlfbUVsNFc4ejB6SGw0Sk9MT1dUeGtyaFhwN25JRGtnYUdEZjVZbHE3UTJFM2JEMzVEZldMTjlSbDJyVnZmVjVTcTFrREU4YWprakt2?oc=5",
-      "published": "Mon, 21 Dec 2026 09:11:45 GMT",
-      "source": "Строительная газета",
-      "description": "Новая реальность рынка жилья: итоги 2026 года и прогнозы девелоперов на 2027-й Строительная газета"
     },
     {
       "category": "Экономика России",
@@ -242,20 +242,20 @@
       "description": "Глава Центробанка РФ: Повышение ключевой ставки всерьез не рассматривалось Anadolu Ajansı"
     },
     {
-      "category": "Экономика России",
-      "title": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEFpUWJJaC1oZThpVVlZV0l1YWlRZFdEYmdQbTc1MGEwbFNDTHNKRWhqcWREdzZkaDFpbldYNlJyZHpiZmtONVhwWFl3ejlkRmtYTTg5NTZKamg1ZlY0U1lSOXEyS2VoaFg1TExmMXRQMkpxanE1MHpVVXpxeTVLdFJONXlOcVg5cEpST3I0MjZ5Z2Y5cHdnbS1rek50NlpNWUVmQ2hrT21oa1ho?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год Финансы Mail"
-    },
-    {
       "category": "Мировая экономика",
       "title": "XI Международный форум Финансового университета: новая мировая экономика и финансовый суверенитет России",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTR5NVAyd1RHMWh5Z2ptaGtFMTZ3U3hQSDkwY0M4WWl4QXdMbExnZVMzcEtHbVhMNVJ5NTNyRUR4ZXBzVGlneGtDZHN1cWgzSnpsbDZSaHB4Z1AzajJYTXJCb05oSl9rMVhxZmV4d2tMZ0FUTVNnWjBTREpBVHRrVVdwejBvNC1ZanIwY0NVbHlaLV82aGhHa2JueWR2bGEzYUxPRlRXMkJWOXdveDFDNnNxTEZKUFhhZlpBRHNndzZocjFqWHU4OUIyWEhSZG5yeS1sR2lnVnN4RHdCNVVmYUJ6VHR5NXJaNURCeWNB?oc=5",
       "published": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "Ведомости",
       "description": "XI Международный форум Финансового университета: новая мировая экономика и финансовый суверенитет России Ведомости"
+    },
+    {
+      "category": "Ипотека и регулирование",
+      "title": "На грабли еще наступят и не раз? ЦБ вынес приговор льготной ипотеке, но это пока не всё",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZGVYSmYtRG5SaU9ESXVGbnJGUjNWby1OR052clVnS3Nwd2dvSXlxSG5QS0lYS3NFaFE1NFRJdjF2YjJfaThJZVJwTG0tNl9kcm9wek8tN0FKYjM0?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "MSK1.RU",
+      "description": "На грабли еще наступят и не раз? ЦБ вынес приговор льготной ипотеке, но это пока не всё MSK1.RU"
     },
     {
       "category": "Мировая экономика",
@@ -267,19 +267,19 @@
     },
     {
       "category": "Мировая экономика",
+      "title": "Мировая экономика на следующей неделе: Обратите внимание на 5 важных моментов",
+      "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxNMF92RDhQSFdBUkVONHVxal9VNHFWS0xGV0FRSGhTZWFOQ1RfVlhWckZIVjdKUlZBeXpWRWtxNUJrOUFNT0dJTmllM2d3ZVkyVlExX0pqWHZfVUZQdGdIMVNzYXkwUjBoS1VSamhUcVRlS1hvX3NodU5STGhBVFlEbFBaQjk4MnlyQ0JjZ0RkZmYzV1ZrcFpyTjdtVWZuNHBuVGZ1YjFZbXR1bjNVRUxoRjNhX1A4MmZZNTlMYWNqV08xU2theEpwNTVLVklJSWpCYTRuVzJlUmV1aWc4ZGxrbVpaNVJCN2V0RWhWQjZiZkhRRjVZOG1uSzNHTDJweHFaeFZQTlAyby1saUFlajhBRTBjdGNBTm1VdkJKM2hSalBzSnlCR3VQWElNQ0ljMVpKNUIyUW9oX1B4dVZZenh2TGlZa1FWdTA5bW5kRi00SUpDU2Y2dVRLb2E4ZE5iYnByOWJCcWVjcU1PclJnTGNKZGxfaHppQzZZZlEyQUhkdlh4eWwtQXM0N0JTV3dPakZxT0lpVVplQ3VFcmhWVjZqREJvbDNLY09LWS1xZnVNdzdFVUpzZUFJOTY3MXBDUWxMUE9zX282SlZkM21jWWUwbkdoRjJTaGN0Y3lnVTNOT1h1ZjVWY1lDQTV2SU9TcGN3OWNiWm9yY29POUM2MHdiM1JBLXRqNzJyc1RZTm5KazNjZ1k5ZS03WnFlM1d1SzRpbDRxT180NW5UcGNvOUYzdGdHN0lCVGxZTmNIVlpqOVZmSXc2eWFLODF0cE1MM1BsX25ZMWdlZzZGVC1lUFl4UkRac2UwQmg5akdEQWxn?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "IDNFinancials",
+      "description": "Мировая экономика на следующей неделе: Обратите внимание на 5 важных моментов IDNFinancials"
+    },
+    {
+      "category": "Мировая экономика",
       "title": "ИИ поддержит мировую экономику в 2027 году, но может стать источником новых рисков — прогноз GS",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14MlR5Ui14dF9ZcEtxNWdDYjh0YkdWM0lqUmlLeTY0RkdWbWFQUW9JSXNVTFlfVmx3MV9YVnQ4NzJFckhuYU1iRUhhZUswMW9KRHQ5Q2NFRXdhR0JoYmNBdFlsQjYzOWM?oc=5",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "The Tenge",
       "description": "ИИ поддержит мировую экономику в 2027 году, но может стать источником новых рисков — прогноз GS The Tenge"
-    },
-    {
-      "category": "Мировая экономика",
-      "title": "Главные события, новости и тенденции развития рынка",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeC1SamJKY0h4YjFEeFRkN1YzTTA0dDV2ZU01and3MUVTZkxBaWpyT2ZGQWo0blcwdzJhUWE2eDd3WHpCelQwZDN3cXVtc2pmaWlHN3hyVm0wSHdIMmtuREFhME1Id3NSSXpEeXBKYThHZ3RoN2g3MlptR2tKb1hvN3gzZmx6UFhq?oc=5",
-      "published": "Wed, 18 Nov 2026 15:00:07 GMT",
-      "source": "Новости - Усинск Онлайн",
-      "description": "Главные события, новости и тенденции развития рынка Новости - Усинск Онлайн"
     },
     {
       "category": "Мировая экономика",
@@ -410,6 +410,22 @@
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в августе Novostroy-M"
     },
     {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Агенты из городов России получат доступ к сервису для работы с новостройками Москвы и области",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdm9LclBRU3NvbU9XeUVrTjdqTXR1Z05ndHlxeGJieFk2U0lpakFEeC1XaTRhME5nYTJYQk85ZnI5dXVrMmFNZDJFSGV0VTZNbmU2UXRmUmtpMWlBT0g3eVhBbldBQTdCdmNUUFlLNGhwWVQteUdsNWluOHM3SmllRHF4NnE4ai1TSTlLWHljbkxUMmtlaHAzVDdKdS1kSXpDOXJMOVFsY2tmQ2lqeEt4dDNGUEVqRERRY2s2RW1xeElhbkRzX3dmLUo2UHlvWW1UeDVQRDNYWWRpMnRPLUVv?oc=5",
+      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "source": "TechInsider",
+      "description": "Агенты из городов России получат доступ к сервису для работы с новостройками Москвы и области TechInsider"
+    },
+    {
+      "category": "Экономика России",
+      "title": "Почему в России выросла нейтральная процентная ставка и что это значит",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE1WcGMtZ3c4bUhBNUxEZHE1YWZQS0phcnhzZHAyRGRJRWNGV2hrYUNsOXVFRnZ5NVRkR04xNjVncmtBVFduTWxNR0JDNXZxczM3UFJwMWMzTzhUU2QxSVZMV3htS3p2NlFyQWdFT3AyMXhNb09iT0J0WjJjUnJyLXN6bjhmSk5MNDBDU0FETGp1VEZDVWJRS2NRQ1hUOThuU1JZVWlMNEdMUXM?oc=5",
+      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "source": "Forbes.ru",
+      "description": "Почему в России выросла нейтральная процентная ставка и что это значит Forbes.ru"
+    },
+    {
       "category": "Ипотека и регулирование",
       "title": "Рассрочки на новостройки изменятся до неузнаваемости: что предлагают Минстрой и ЦБ и почему это ударит по покупателям",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PeXNKdmpfSk9RaTZrc0hfUVlabmlmZWRMdm0wWEtRY0g0WWRnMDdwZWtpQTRxVjlnREJMMkZIenBZTDNQS0xoQnFxTdIBUEFVX3lxTFBZWnJXM2l3QmpQdWpzcHUxVXVFa01sZV9sQmFMQ3FQVldGaGVFS3Q4LXIzNm1IeEJkeGlocTRJcml5Q2JQOGNWSHQxa2lObnBf?oc=5",
@@ -482,22 +498,6 @@
       "description": "Определены самые покупаемые новостройки Москвы и Подмосковья в июне – новости на сайте Novostroy-M.ru Novostroy-M"
     },
     {
-      "category": "Мировая экономика",
-      "title": "Экономика Японии оказалась на краю пропасти",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGc5Nm1FNUMzRW9sN2NCd3RsbG9VUllYMUF2V3IxRnVQUTFtcnBHN3d2cnBVcEVicEpKTi1EWmdNRW1IRi1zYkpXclpzTnlfeXdrbHM3ZjdYREZVZjZwMDl3c2tWYTJWcENzWDhCYnJxanhacXhoX1VjQk5BV1E5eU9pODladUVVYjRkaUx0VE5BQkx1MlE?oc=5",
-      "published": "Fri, 10 Jul 2026 12:13:20 GMT",
-      "source": "Эксперт",
-      "description": "Экономика Японии оказалась на краю пропасти Эксперт"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYms4Qm5qamt3V04wQXV0WGZISElXV05CenNXUWs5eGlPQTRDQ05NbEJsR3Y1bExpMjJFcnpadE1LUjF6aXV6akYySnZlNzVUeUthQXNfNFQwWW5zVU1OQVYtNUlOQ08wYm91bg?oc=5",
-      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне Novostroy-M"
-    },
-    {
       "category": "Ипотека и регулирование",
       "title": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRXVnUWEzRjZxSGNSSWhEbnhmMDZkNmdQdlJzZDlFWEY1VW9JdGRBNy0zLUp0MUVFaVU4R3dXOHBBTTJ4NEU2QVVuV0VpYWNoX2xYbkpUck7SAVNBVV95cUxNWTFISTdyZnk1Q0dTLWhVTmw1T0hGZkVvNDFyUTZBbUgxNkxpTjBja3FzLURHQl9za0tWTjlNbWZzTzhsUFhtSk1IVC00cEZTc0h1QQ?oc=5",
@@ -547,19 +547,19 @@
     },
     {
       "category": "Мировая экономика",
+      "title": "Почему экономике США грозит резкий переход к затяжному risk-off режиму",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjlvVmdjRml3dk1lMXJtRWJHRVVmQ2FhLU9yYzdxXzFhV1RWVG5JbU1Qam1kQmVlNzQ4ZFdBd1dmLVoyQ0Y3bzBRS0FxVHRlRjR2bGN4SzhyNXFzc0J0ZkJHdnhEc3duOHZURlh6TnhnLTR1YnZoVFM0eGFhYlUteFdvemdMNmM1YUxZd3NLd2ZBUW1icnlQdVBBM3J5UDd1emhsQUpxTGdVRVlTYXUxdnZfaHZJZEFyWFhzVzBHa3c?oc=5",
+      "published": "Sun, 17 May 2026 10:11:23 GMT",
+      "source": "Эксперт",
+      "description": "Почему экономике США грозит резкий переход к затяжному risk-off режиму Эксперт"
+    },
+    {
+      "category": "Мировая экономика",
       "title": "Как финансовые спекулянты подчинили мировую экономику",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEQ3FqMGJsTHhLdlZwbmpqM1BpLV85QnhPVTkzMWNqVE5lUXRuMzRFN2lYMGRXbUo3T3h4ODZFcnBhWVZGZmJRZ1VuMzVld3BCT2c?oc=5",
       "published": "Fri, 15 May 2026 07:00:00 GMT",
       "source": "doxa.team",
       "description": "Как финансовые спекулянты подчинили мировую экономику doxa.team"
-    },
-    {
-      "category": "Мировая экономика",
-      "title": "Мировая экономика в тени войны",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmdwcWtCWlIxWmFSdEh4NS02bFNyQ09GWEVvRERCU2NYSTdFOFJTWGNMV09ET0NiWXE2dnNJVUVncl9rVGJ4YUN0eFN0U0tTM0ExZWhraVhxcW9QLVJfTEFkQXFQQVBhVnFGdlI5R2lQZTkzaTJNYWoxY3A0eEM0clpCNmJBazR5QThzemZuTncyVTN1T3c?oc=5",
-      "published": "Wed, 01 Apr 2026 07:00:00 GMT",
-      "source": "International Monetary Fund | IMF",
-      "description": "Мировая экономика в тени войны International Monetary Fund | IMF"
     }
   ]
 }
