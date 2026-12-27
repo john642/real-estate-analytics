@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:15:58.807047+00:00",
+  "updated_at": "2026-12-27T22:15:44.010632+00:00",
   "items": [
     {
       "category": "Девелоперы и продажи",
@@ -8,14 +8,6 @@
       "published": "Sat, 26 Dec 2026 14:40:53 GMT",
       "source": "Эксперт ЮГ",
       "description": "Скидки, ремонт и парковка в подарок: чем застройщики заманивают покупателей квартир Эксперт ЮГ"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Неустойка застройщика до 2029 года: новые права дольщиков и правила приёмки",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWE4ycXpjajFTZEltZFdPZW1EMVU2WHd4WEpnOHp1LXhINXhNVEtmUHh0S2NCX3RpekJXeE82cno1THFWd05XQ3hQckJabW1vOEc0OHQ4V0tYem0wb1ZydzFyZnlZSzJ2OVhKakR5ZkVXWjRNMGh0enZPOFhQNGhaakpBVjM1X2JUQzY2TkVzWUpFYW9HS0xN?oc=5",
-      "published": "Sat, 26 Dec 2026 14:05:18 GMT",
-      "source": "Новости Севастополя",
-      "description": "Неустойка застройщика до 2029 года: новые права дольщиков и правила приёмки Новости Севастополя"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -32,6 +24,14 @@
       "published": "Fri, 25 Dec 2026 13:32:38 GMT",
       "source": "Новости Севастополя",
       "description": "Рынок новостроек России в 2026 году: ипотека, долги застройщиков и прогноз на 2027 год Новости Севастополя"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "ТОП-10 девелоперов Крыма — 2026: рейтинг «ИНФОРМЕРа» по широте строительного портфеля",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqNnM1VzJjbFJvbEFvVEcya1paNlFyUXpkZ1NCbjJoQTRlZlVCQU9qX3MySWViWm9lZ3dLLWtxUHVDeUp6WlhoYWU1c1hRTmpQal9Ec1NHQm1UWFk1Zi05dDNURnM3WF9yZk5nc0kzYWtxSmc?oc=5",
+      "published": "Fri, 25 Dec 2026 13:05:53 GMT",
+      "source": "Новости Севастополя",
+      "description": "ТОП-10 девелоперов Крыма — 2026: рейтинг «ИНФОРМЕРа» по широте строительного портфеля Новости Севастополя"
     },
     {
       "category": "Девелоперы и продажи",
@@ -98,6 +98,14 @@
       "description": "Неустойки застройщиков отложат до 2029 года: что изменится для покупателей квартир Новости Севастополя"
     },
     {
+      "category": "Девелоперы и продажи",
+      "title": "Спрос на новостройки на Юге России будет зависеть от доступности ипотеки",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5USHQ0d0RyNF9YcEJvYl9rT2o0WGtDazNPaDVMZEQzbEhtdVRIZHM3UjJ6dXdvTkZHMGxGN2pVWmItSGZYeC1Ya2ltQmdvdno4Z2c?oc=5",
+      "published": "Thu, 24 Dec 2026 10:00:10 GMT",
+      "source": "Деловая Газета.Юг",
+      "description": "Спрос на новостройки на Юге России будет зависеть от доступности ипотеки Деловая Газета.Юг"
+    },
+    {
       "category": "Экономика России",
       "title": "Экономика России в 2027 году: прогноз ВВП, инфляции и ключевой ставки по четырем сценариям ЦБ",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDB3eTF6cHpFZmlqN1pCVlBCUEctc254VkdPUzVucXM3MXV2TFJ1OFg1MjFDb3BPODNqWnVJazlaRHpLNWV2cmVfaXFvVWpwUjNRNl85MEk5Z3B4ZFE3TzZOaHFwNzNCOWZDSFFjTlhoUnpXRloyQUloMFhydzRqQU1LS2FMT3J1NE55ZGs4aWZzTFVEY0hqMjZjeGhZdWVhcjR3QjlnQ3pvTDFSdGVBWVBMd1NfRzg?oc=5",
@@ -162,12 +170,12 @@
       "description": "Итоги третьего квартала 2026 на рынке недвижимости Москвы и Московского региона Sostav.ru"
     },
     {
-      "category": "Девелоперы и продажи",
-      "title": "Время – деньги: покупатели новостроек не хотят ждать ключи годами и выбирают уже сданные дома",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92dV9vbUxBYmF2emhXdkpJWERuWS14Q0lob0taYjc1MXdqbUtGeDdSM2NpOXMwZHJodmJhZ1pVWnhyVV9TdzdkakE4bFYwZDlZeEhfdmlHcFA0aERUWDFCQnVnbWZ5Z1lZakE?oc=5",
-      "published": "Mon, 21 Dec 2026 14:41:30 GMT",
-      "source": "Novostroy-M",
-      "description": "Время – деньги: покупатели новостроек не хотят ждать ключи годами и выбирают уже сданные дома Novostroy-M"
+      "category": "Экономика России",
+      "title": "Ставка снизилась, деньги подорожали: экономика дорогих кредитов в России",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2M3Tmw1U1FpTmNTM0FoaWNuNWdGMkhFZkM1djZWLWVkcU1PVFJ1bm03T0FaSFM5LTRXRlhaRXE3T19IOF9uQnVIQ3hYUm03cWtlVEZuWEFOVHY2c19wd3BXYTFmbW1pSG9TOUdaVE1ZM2dPZGxweVdDeU5VLVQ0dzRvUS10dw?oc=5",
+      "published": "Sun, 20 Dec 2026 15:08:41 GMT",
+      "source": "Новости Севастополя",
+      "description": "Ставка снизилась, деньги подорожали: экономика дорогих кредитов в России Новости Севастополя"
     },
     {
       "category": "Экономика России",
@@ -242,28 +250,12 @@
       "description": "Глава Центробанка РФ: Повышение ключевой ставки всерьез не рассматривалось Anadolu Ajansı"
     },
     {
-      "category": "Экономика России",
-      "title": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEFpUWJJaC1oZThpVVlZV0l1YWlRZFdEYmdQbTc1MGEwbFNDTHNKRWhqcWREdzZkaDFpbldYNlJyZHpiZmtONVhwWFl3ejlkRmtYTTg5NTZKamg1ZlY0U1lSOXEyS2VoaFg1TExmMXRQMkpxanE1MHpVVXpxeTVLdFJONXlOcVg5cEpST3I0MjZ5Z2Y5cHdnbS1rek50NlpNWUVmQ2hrT21oa1ho?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Финансы Mail",
-      "description": "Что сказала Набиуллина на форуме «Россия зовет»: ключевая ставка, инфляция, прогноз ЦБ на 2027 год Финансы Mail"
-    },
-    {
       "category": "Мировая экономика",
       "title": "XI Международный форум Финансового университета: новая мировая экономика и финансовый суверенитет России",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTR5NVAyd1RHMWh5Z2ptaGtFMTZ3U3hQSDkwY0M4WWl4QXdMbExnZVMzcEtHbVhMNVJ5NTNyRUR4ZXBzVGlneGtDZHN1cWgzSnpsbDZSaHB4Z1AzajJYTXJCb05oSl9rMVhxZmV4d2tMZ0FUTVNnWjBTREpBVHRrVVdwejBvNC1ZanIwY0NVbHlaLV82aGhHa2JueWR2bGEzYUxPRlRXMkJWOXdveDFDNnNxTEZKUFhhZlpBRHNndzZocjFqWHU4OUIyWEhSZG5yeS1sR2lnVnN4RHdCNVVmYUJ6VHR5NXJaNURCeWNB?oc=5",
       "published": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "Ведомости",
       "description": "XI Международный форум Финансового университета: новая мировая экономика и финансовый суверенитет России Ведомости"
-    },
-    {
-      "category": "Ипотека и регулирование",
-      "title": "На грабли еще наступят и не раз? ЦБ вынес приговор льготной ипотеке, но это пока не всё",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZGVYSmYtRG5SaU9ESXVGbnJGUjNWby1OR052clVnS3Nwd2dvSXlxSG5QS0lYS3NFaFE1NFRJdjF2YjJfaThJZVJwTG0tNl9kcm9wek8tN0FKYjM0?oc=5",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "MSK1.RU",
-      "description": "На грабли еще наступят и не раз? ЦБ вынес приговор льготной ипотеке, но это пока не всё MSK1.RU"
     },
     {
       "category": "Мировая экономика",
@@ -499,14 +491,6 @@
     },
     {
       "category": "Ипотека и регулирование",
-      "title": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRXVnUWEzRjZxSGNSSWhEbnhmMDZkNmdQdlJzZDlFWEY1VW9JdGRBNy0zLUp0MUVFaVU4R3dXOHBBTTJ4NEU2QVVuV0VpYWNoX2xYbkpUck7SAVNBVV95cUxNWTFISTdyZnk1Q0dTLWhVTmw1T0hGZkVvNDFyUTZBbUgxNkxpTjBja3FzLURHQl9za0tWTjlNbWZzTzhsUFhtSk1IVC00cEZTc0h1QQ?oc=5",
-      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "source": "БИЗНЕС Online — Новости Казани",
-      "description": "«Когда ЦБ снизит ставку, тогда и подрежут»: Хуснуллин и Силуанов перенесли «казнь» семейной ипотеки БИЗНЕС Online — Новости Казани"
-    },
-    {
-      "category": "Ипотека и регулирование",
       "title": "Новые ставки по «Семейной ипотеке» станут известны в ближайшие дни",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXR5WkNnY0xVVjFRRjFCcUp2ekdnRDM5dF9OdkowUURFcnFQTjZHczllenl2NW5yYmIxTHo5bDFUemVOLWpGMnNtTFBqX3NYbHlYVGhLSGItcHVTZE04aG03LVZHUUtENWktVHN6U0tUZlVSZ1Z4MXRDVzBKajBxRTdSQndfOXpHQUlmS2hzLXltTHhUVzByNDZEUEpuWHBqRkh0enlrdw?oc=5",
       "published": "Fri, 19 Jun 2026 07:00:00 GMT",
@@ -560,6 +544,22 @@
       "published": "Fri, 15 May 2026 07:00:00 GMT",
       "source": "doxa.team",
       "description": "Как финансовые спекулянты подчинили мировую экономику doxa.team"
+    },
+    {
+      "category": "Мировая экономика",
+      "title": "Мировая экономика в тени войны",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmdwcWtCWlIxWmFSdEh4NS02bFNyQ09GWEVvRERCU2NYSTdFOFJTWGNMV09ET0NiWXE2dnNJVUVncl9rVGJ4YUN0eFN0U0tTM0ExZWhraVhxcW9QLVJfTEFkQXFQQVBhVnFGdlI5R2lQZTkzaTJNYWoxY3A0eEM0clpCNmJBazR5QThzemZuTncyVTN1T3c?oc=5",
+      "published": "Wed, 01 Apr 2026 07:00:00 GMT",
+      "source": "International Monetary Fund | IMF",
+      "description": "Мировая экономика в тени войны International Monetary Fund | IMF"
+    },
+    {
+      "category": "Ипотека и регулирование",
+      "title": "Уроки «Самолета»: как построить компанию номер один в России и… попросить 50 миллиардов",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85cVU3aXoxanN6QzVRTld3QmRzek5jN1F6TnV1MWVuSFU1SndxM3dOMy1GTkR0ZWEwMTBkb19HT2UwQ3hyUVBtY3JraGJZenNqSDdmTlppOTE?oc=5",
+      "published": "Thu, 12 Mar 2026 07:00:00 GMT",
+      "source": "БИЗНЕС Online — Новости Казани",
+      "description": "Уроки «Самолета»: как построить компанию номер один в России и… попросить 50 миллиардов БИЗНЕС Online — Новости Казани"
     }
   ]
 }
