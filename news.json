@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-29T23:37:41.202940+00:00",
+  "updated_at": "2026-12-30T14:18:22.891266+00:00",
   "items": [
+    {
+      "category": "Мировая экономика",
+      "title": "«Серые лебеди» 2027 года: Financial Times назвала десять возможных потрясений для мировых рынков",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLTc5OWQ4VXV6QjBSaDR1MnhkTlpCZTRRQ2xoUVBrX3BXWjZvOWJUY1lWeVZpVU84dW1JMFVJekFYakdjR25HVXZuck1CTEp2bk9NY0pjYnJOOGIxaE92QWtaNm14RG4yZG9LQ09IelR5NEhXRDZrQjhnYVZxSndEUDdZbUVHLVN6S2tmbEYyakxmVU5QdVE4MFR4VDk?oc=5",
+      "published": "Wed, 30 Dec 2026 12:00:10 GMT",
+      "source": "Финансы Mail",
+      "description": "«Серые лебеди» 2027 года: Financial Times назвала десять возможных потрясений для мировых рынков Финансы Mail"
+    },
+    {
+      "category": "Мировая экономика",
+      "title": "Финансовые итоги года для мировой экономики и Беларуси",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BeHZTMXFXZ0U4WVprSUY0NlhadHI2YnZyVDhvY3dCcm5UcHJkQi1GaVVKZEU3bjQ5c1NDelFScGlRNFhqWVBYdW4xVXN1N2sxS296a0plZ2dCcjhjVVo5WlBSdUp0eE1WWVNmbGNoaw?oc=5",
+      "published": "Wed, 30 Dec 2026 06:00:28 GMT",
+      "source": "Myfin.by",
+      "description": "Финансовые итоги года для мировой экономики и Беларуси Myfin.by"
+    },
+    {
+      "category": "Экономика России",
+      "title": "Экономика России в 2026 году: 10 ключевых цифр и трендов, ВВП, инфляция, курс рубля",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGMwZHA4cElJVGQ5WXIzSGI3WmJ4RGlBTHhhZG5hYkdtUmtnMEtkODJSNUlmS1ZpRU5UWVZEQlB1QkMwLThFTDcyZkZQMklqN1lMcUFhbXJhdHVkalkzX1hDNlJlMmp1RzJUTkN2aGZLSGw4NV8yM1NtcURoR3g0eDVKbUFLY1E?oc=5",
+      "published": "Wed, 30 Dec 2026 04:30:18 GMT",
+      "source": "Финансы Mail",
+      "description": "Экономика России в 2026 году: 10 ключевых цифр и трендов, ВВП, инфляция, курс рубля Финансы Mail"
+    },
     {
       "category": "Девелоперы и продажи",
       "title": "Тысячи квартир ждут покупателей: почему продажи новостроек Крыма отстают от строительства",
@@ -19,19 +43,11 @@
     },
     {
       "category": "Девелоперы и продажи",
-      "title": "Спрос на жилье падает, застройщики готовятся к росту",
+      "title": "Спрос на жилье падает, застройщики готовятся к росту - Недвижимость || Интерфакс Россия",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXVId0U1elgwSkhpTWVmZThPX0ZPSlJocXFoRGRqN09nVW5FVHVYSF9LeW1scGFpVm53aXRRUTdfcHVpQ2FBSUtmRVRiRUJaN2dPbWZZdV9vSTgtcjNjdHJTRkNjeEFxQ2RsNW5HN0N3X2FXaTNNNENQX2l1XzlPdlBmZVlGWmJ6VFhvWHdoSDQ4VDdiTjdVN0RTUFZuSi1fV2N5a291cw?oc=5",
       "published": "Tue, 29 Dec 2026 10:30:00 GMT",
       "source": "Интерфакс Россия",
-      "description": "Спрос на жилье падает, застройщики готовятся к росту Интерфакс Россия"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Скидки на новостройки скоро исчезнут: какое решение ЦБ заставит застройщиков резко переписать ценники",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5mYjRlbUczSC1kU0tNYkRUUmtmdG5aZTBzWmJUSndiemNzLXpFQjNEbW82SHhwQk15akNrTEY3OWdQZHJw0gFKQVVfeXFMTmpSTTVCenJGMVBSakk4cnNKclhXM0xEYUU5MWdrR051NVRPQTJEVDZqWUh0aWJaRS1nZGVFSmdNeU1OS3h1Qk9qanc?oc=5",
-      "published": "Tue, 29 Dec 2026 09:00:35 GMT",
-      "source": "VSE42.Ru",
-      "description": "Скидки на новостройки скоро исчезнут: какое решение ЦБ заставит застройщиков резко переписать ценники VSE42.Ru"
+      "description": "Спрос на жилье падает, застройщики готовятся к росту - Недвижимость || Интерфакс Россия Интерфакс Россия"
     },
     {
       "category": "Экономика России",
@@ -48,6 +64,14 @@
       "published": "Mon, 28 Dec 2026 16:58:50 GMT",
       "source": "https://saomos.news/",
       "description": "Набиуллина связала паузу ЦБ в снижении ключевой ставки с ожидаемой инфляцией около 8% https://saomos.news/"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "В 2027 году в России могут продать на 30–35% меньше квартир в новостройках",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzB0YjNlTVU5T2JuTGk3MDR0ZnZPWno5RzlBQWlNckZMbUpzMmJkandxSVFuR1AtMVdOVTgwMmtRN0Z3aDNOcHJCV09SRWp6NVN4QzVZaHJxbVMxV2VETTdDZTNsbVZ4ekU4a1ZsYjdkQ3dZeTE0cGdTSFgwdEl6Z0R1OHBkeFA2c3RWcERXcFkwdEFIcFVRbEl6RGhLV2otNFg3cExsbXpidw?oc=5",
+      "published": "Mon, 28 Dec 2026 16:45:24 GMT",
+      "source": "https://saomos.news/",
+      "description": "В 2027 году в России могут продать на 30–35% меньше квартир в новостройках https://saomos.news/"
     },
     {
       "category": "Девелоперы и продажи",
@@ -106,14 +130,6 @@
       "description": "Новак рассказал об ожидаемом уровне инфляции в конце года Вестник Кавказа"
     },
     {
-      "category": "Ипотека и регулирование",
-      "title": "Главные события рынка недвижимости: ставки, цены, новые законы - Новости",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWJLT3JzdWM4ek5WOFVTZEs1NGNEYlJMVC1Wa0VHOFJRdWR0Uy1xN0FXQlkyaDNWMXQ1Vm40WXpQU25iclZ1SHdPZ1BKWjlTVTNSZWxDSUczSjBrbk9GQzY3cHZzTkV4Yzd0VlRpQ2ppVHh0WTZhVklKNlVoR0NxcVRCS2JXY21pVDRyUEJn?oc=5",
-      "published": "Mon, 28 Dec 2026 06:00:00 GMT",
-      "source": "Журнал Домклик",
-      "description": "Главные события рынка недвижимости: ставки, цены, новые законы - Новости Журнал Домклик"
-    },
-    {
       "category": "Девелоперы и продажи",
       "title": "Рынок недвижимости упадет на треть",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRUNYcFRCZjhBRjlxZ3Uzc19aUEpLY3lBTUZoaERZdGFWY0ZnNDZDZXRSbE5nYzV6ME40WW1lZDlpVVN4RkctaXFWSkxhQ1V1YkYzUW5mMUd5N3ZkSEpLSWR2c1l0bVJYdm1kMWpxMkM?oc=5",
@@ -133,7 +149,7 @@
       "category": "Девелоперы и продажи",
       "title": "Рынок новостроек России в 2026 году: ипотека, долги застройщиков и прогноз на 2027 год",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEFrVWIyT0p4VjZndUo3OGdfcUhIRl84UXBrVmlzQ0hRUGREOWpXTExldnh0U3pIUFd1UnpoMzZ5RVdjVGpyNFViQlRSZWN3VGUxUEozTE1maEtIVlA5VEdSc1puVTlOd1I5RDJBVkl6WTZjNGtBR0RuVzRBRGM4cHpzSlAtaE9PRE4zbl81TTJHdw?oc=5",
-      "published": "Fri, 25 Dec 2026 13:32:38 GMT",
+      "published": "Fri, 25 Dec 2026 13:10:54 GMT",
       "source": "Новости Севастополя",
       "description": "Рынок новостроек России в 2026 году: ипотека, долги застройщиков и прогноз на 2027 год Новости Севастополя"
     },
@@ -176,14 +192,6 @@
       "published": "Thu, 24 Dec 2026 07:20:00 GMT",
       "source": "TKS.RU",
       "description": "Инфляция в России превысила прогнозы и осложнила перспективы снижения ключевой ставки TKS.RU"
-    },
-    {
-      "category": "Девелоперы и продажи",
-      "title": "Как россияне выбирают квартиры в новостройках: возраст покупателей и будущее продаж жилья",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGVRQXBadlpNNnJpbnNBYXVsS2JIWHpXc1dVYWRxNW1DNnZkTk5OUzdvMDM2dVd0ckRyTWFSVWczTGh6R2tIRkpCb1FoVHRWYTVIZXdkay1teHRCUnFwM0ZaemR6dWxSeWkxVmVMVEx1cTFwQ29tRFRzQmFyZWFRR0hQVTZNdWV2dm1NMFdBenM2c3FtbHJCSUVkdE1XQQ?oc=5",
-      "published": "Thu, 24 Dec 2026 06:05:09 GMT",
-      "source": "Новости Севастополя",
-      "description": "Как россияне выбирают квартиры в новостройках: возраст покупателей и будущее продаж жилья Новости Севастополя"
     },
     {
       "category": "Девелоперы и продажи",
@@ -274,20 +282,28 @@
       "description": "Опрошенные ЦБ РФ аналитики ухудшили прогнозы по инфляции и ключевой ставке на 2027 год Frank Media"
     },
     {
+      "category": "Экономика России",
+      "title": "Аналитики ЦБ повысили прогноз по ключевой ставке на 2027 и 2028 годы",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0hCelFIQUNXa0lZSDFBaHZvSS1nX3VkOWxhUklFbmJCZFN1WXdkQXFMZUUxRXd1S0tUczk1OThqSGFxY0diZ3poRnNwRUo2TmE5LXJPNWNUaDJGcFdkS2RVWmdMZTJKcUNfM3BfZEZ3U1ZMWVQyNGFORUc2QUZ6VHhXeFdRRmtkUmJ2dk5QcnBtakJ0em5RME5Wd240b2d3MnpVZUZiNGphdTY4LXR1VzhFRmhFTFN5VlE?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "rosbalt.ru",
+      "description": "Аналитики ЦБ повысили прогноз по ключевой ставке на 2027 и 2028 годы rosbalt.ru"
+    },
+    {
+      "category": "Девелоперы и продажи",
+      "title": "Цены на новостройки зимой 2026/2027: прогнозы застройщиков и что ждать покупателям - Новости",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEg1aEJvdkxzYXdkZ3poNk5TWkhpX3JjVWo2WVA3RWtMZVpnT0F0M1I4Y3Vvbm1yUWEwQlZqUHlOQmotd3JBTFRKNEdCYWJOYVlDNHBkWG9zNVc4c2NhdWxDb0VwS0xqSWN6SUZ3c1VQdG9Udzl6QjBXRUtkY2dEOGo4N0pMUnhkTW5kMnpIUU4ydw?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "Журнал Домклик",
+      "description": "Цены на новостройки зимой 2026/2027: прогнозы застройщиков и что ждать покупателям - Новости Журнал Домклик"
+    },
+    {
       "category": "Недвижимость Москвы и МО",
       "title": "В Московском регионе продолжают снижаться продажи новостроек и спрос на ипотеку",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbnBsbHVFVDktWmlUNTFWdTgzZjZpdjJJZTNPMlFlSzdpNmthYm01ZFMwSjJKZktQUEVOT0hKQWVwdVZHMmd6MVJtbURlME5Vd1UzWmszdHU4UUR4U3FTNmlhQmNyaVJCWEVnX0drNWlEWkZxOWc?oc=5",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "Novostroy-M",
       "description": "В Московском регионе продолжают снижаться продажи новостроек и спрос на ипотеку Novostroy-M"
-    },
-    {
-      "category": "Экономика России",
-      "title": "Эксперты прогнозируют трехлетний период двузначной ключевой ставки",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTM4dDFCZU14Y1o0eFNKRmF6ZGFIUGM3TGM0QmJab0lFb3V2ckNHSGFGRUl6bnlMaU9KT0JaNkwtbmZ0M0NCQ25YN1BtMTZ0elhsQWxuemZ6ajRrV2ZzMTdnSDFYSFVHaUx5Y1NIRnVHOV95cUJUVXNURW5KZ0R6TUJ1UXdOM3MtdUVzS3NsejBSUnBmMWJZTjlwT0kzNG4yS2tBanc1RWlLdDQxMmM4RjU5N2TSAboBQVVfeXFMUHlweXk4dGl5c1VweWZPRVA0Rzd1VE5zaTE1V1o4UzNPVFFEVkFveUk3b2hyY3hCU3JMSjdyczZNTk9IQjlkempLR282ZzBJQ3BiSXAxQnpNUFRUMDRQTmNscC1nQzB3bFdVM2ZPZFl4Vi1mUU1oVURKeFlmV3JibTZQR0d2WGVDLXViUllyZmVhcHQ2Wm92cDFubk9RekJWa2U0eXg2Qkx6SW9rQ1ZMYUFyc0ZWWWhxb3NR?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "evening-kazan",
-      "description": "Эксперты прогнозируют трехлетний период двузначной ключевой ставки evening-kazan"
     },
     {
       "category": "Экономика России",
@@ -304,14 +320,6 @@
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в ноябре Novostroy-M"
-    },
-    {
-      "category": "Экономика России",
-      "title": "Глава Центробанка РФ: Повышение ключевой ставки всерьез не рассматривалось",
-      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxQRTYyd0JZUlJhb1Q2TzlPV1AzU0NMVTJtVUV0eFd3VFMyMW5QZURJV1VDRHdMd21yVVZFVkJSLXdXSDJ6LXNqMi1tYzdBUzAtMVZYZFloaS11WmV1MFhsWktLRzcwUmZxc0xGcHpZNHczOG93WWowV1UxaFJHX0tqdWVIRm9JazA0R0ZZYWZRdUZ5bDRxUFZiM19xeURoMnZsMTdtYmxSZl9ZZUs2UkdIUjlVUFVuc0t6UW0zRUoyNVMyaXYyY1RKNGJ6UEtJbGRyVjFEVFUwMVJXV0JRVkpMOEtIR1FVcXJpWDgtbldwSjZfamlYSmlvc1BVb1B2cnlXb01EN2o5T1l2REV2RUdLaXNWdE9TNnlzWmUzWGtOYkRHMktfVlFtUGs2VHVUSTc1Rnhkdzd6NWhaVUxLU2FEQi0wQmtReG1nN0dnbmxHdUxrOUpXd1FkTEJIMDE1dDM2ckRZa3JqZDI5b0IzRUxGcXN6d2ZmamJvRzg5MVNrdUdCTkoyVHRYb2dDcVZPYWZHTWFlOURmNDJDTDdnMUwyWmhaeTJ1bDZiQWF5MjdUS0dzRm42MnJQNkd4R3lBRWUtaXlVUnc1ZXZwUGkzMXh3ck93VzgxT204SUhJbUNiV3MzNWRKS1p5eW9LWkU3bFhCRk5xVFRZRE9hTkJwMGlhdHpLbjl2TjhnU19KcTVyZVg4ZlFWRkdCZlZFU1BTa0dxcmg0MDB1QS02VW5zMU55aGhYS0xfMlFoM0xQVGNZZ3RUZjRBVVBVME9UM1dIc3R4LUlTU3VLVGpNVXZQUHAwaG4yNmpMN2FNbUd2OThpbnF6dXdhMnhiZjdKb3FUbGoxUzlYQ1RfSlJtd0MwcWRIV0NpZnlZcHhGTUJrM3ltcW5LX3RC?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Anadolu Ajansı",
-      "description": "Глава Центробанка РФ: Повышение ключевой ставки всерьез не рассматривалось Anadolu Ajansı"
     },
     {
       "category": "Мировая экономика",
@@ -354,30 +362,6 @@
       "description": "Мировая экономика «стоит на одной ноге»: МВФ предупредил о рисках зависимости от ИИ Oninvest"
     },
     {
-      "category": "Мировая экономика",
-      "title": "Глава Агентства выступила на Конгрессе финансистов Казахстана",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSzNRcWlISTR6ZlNzRE9vY0VfZUxXYnl0RjhldUg1bElLWUhwazBqeFliZG00bWVCS2kwaS1odVg2bjU2SS1qYmRfVXhIY1A4RmdiY0lSNVhDOG9YVXY4ZDFGN1BnMXp5NGpCUGtuT0o?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "GOV.KZ",
-      "description": "Глава Агентства выступила на Конгрессе финансистов Казахстана GOV.KZ"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "Запуски новостроек в Москве за год снизились вдвое – новости на сайте Novostroy-M.ru",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WWFNNE9oc1NFV2lYb3Z6bE0wX3hXcktSbm45SkZJaTI1QThRUGp6OVdTVzhuVk9wVUVadjFCS1VuSlpEMzRmZjRVQzRmS1FZVmZwRlRyMDFOWVFrMmRVSUFLU1NGWDI4LVlPY2t2NA?oc=5",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "Запуски новостроек в Москве за год снизились вдвое – новости на сайте Novostroy-M.ru Novostroy-M"
-    },
-    {
-      "category": "Недвижимость Москвы и МО",
-      "title": "В октябре в Московском регионе снизился спрос на новостройки и ипотеку – новости на сайте Novostroy-M.ru",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNEp5V0VhZVoxYmFWOVljYmtnUm1NXzFzNFNpX1Vpb1piYWpPZFZaVDVWdlUybXh5alk2cjdvQklfX1ZadE1CN0QwbVY1eHhIM3R3YTZnMmJGc2FZdW54aXhrdDVwOXNzeEE?oc=5",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "source": "Novostroy-M",
-      "description": "В октябре в Московском регионе снизился спрос на новостройки и ипотеку – новости на сайте Novostroy-M.ru Novostroy-M"
-    },
-    {
       "category": "Ипотека и регулирование",
       "title": "Итоги недели: машино-место по семейной ипотеке и новые правила оценки заемщиков",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUtLWmZsUzJHMWVGUTNEVG9FMTdKUV91SmhVM2YxNzI0OFNIRXR0aXctaWlQNVBVbW4wblNKbXFGdFdlNG1uZHZ2WXNLeVpfUW5USUJ2S0JjNVp4bmZJVi1IN3praGZTNk9DcUVDUVZFOGRWc3pmTWt4c2JjMzVNTnZoZmhHYTQ5MlVQZ3Z1ajRhbUs0SWlvTTZpRFB2VVZ1ZkczM01vcHdVMGRYaExRNDNZaWZjblREaGttQw?oc=5",
@@ -410,14 +394,6 @@
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в октябре Novostroy-M"
     },
     {
-      "category": "Мировая экономика",
-      "title": "МВФ: ИИ-пузырь может лопнуть, попутно нанеся огромный ущерб всей мировой экономике",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1fTl9jeG1mN1BQcXN5RWxHOXlYNmk4b0N0czBvekdnODA5TjRyMGl6RHBtdWVnOGw2RnpiUk9Ibl9CWm8?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "ServerNews",
-      "description": "МВФ: ИИ-пузырь может лопнуть, попутно нанеся огромный ущерб всей мировой экономике ServerNews"
-    },
-    {
       "category": "Недвижимость Москвы и МО",
       "title": "Определены самые покупаемые новостройки Москвы и Подмосковья в сентябре",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zRWVMZWtLM3p1MEE4WE9hYnpmSHluN0Qzd2RjSGZNWHhuTUpsYjNyUE8taHd2T3Z2aHhlNXZyOVhxMkNuMlFENmcyeXJjNHU4TkY1aEhyb0VrNVZUYUpDazlZUTFJSEFZVXVBdmNyUzg?oc=5",
@@ -440,6 +416,14 @@
       "published": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "Novostroy-M",
       "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в сентябре Novostroy-M"
+    },
+    {
+      "category": "Недвижимость Москвы и МО",
+      "title": "Итоги августа: спад продаж новостроек привел к сокращению выручки застройщиков на 22%",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PQUR1d3ZqVTNBUnpFRnFNT1BIdzJJV2JpLWxlanI2NFczYlhMbXlxLURHeVZudkhjYXJZcmZESFdOaDg5Ulk2N2hTaW5mT3JNeU1qM2JselpsTENfV3NOVTZaYw?oc=5",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Итоги августа: спад продаж новостроек привел к сокращению выручки застройщиков на 22% Novostroy-M"
     },
     {
       "category": "Недвижимость Москвы и МО",
@@ -515,19 +499,19 @@
     },
     {
       "category": "Недвижимость Москвы и МО",
-      "title": "«Дешевого входа не осталось»: почему в Новой Москве новостройки дорожают быстрее",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGNEcXBkRTRLelpWQXdVTEdiOUdMOUx2bVh1aUY0RW5wM19QdHdhbEZHQXZEWUJSYWFIaGlHOW9Ja2lycks1WkliT1dBdlo3NUFSQ0ZsOUg4ZFpYTTNPeGJnMjlmbTk4alVQZUNMT0V2ZThuNl9VLVNTUVMzNVN3VDZKalI5Qlk2UWUtV0MwdDRpNDhxNTRiN1JWYW9HX2s3UlBUUUVpRmlnZzQ?oc=5",
-      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "source": "RTVI",
-      "description": "«Дешевого входа не осталось»: почему в Новой Москве новостройки дорожают быстрее RTVI"
+      "title": "Определены самые покупаемые новостройки Москвы и Подмосковья в июне – новости на сайте Novostroy-M.ru",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZVMwRDV5eHJjMkZxQWNQVXRYelJQOFJzOXNnY09CU3RZaTFfZjNVcjJmQWZGVzFHdktLUm8yV29rZGZOVlJ4T2tpaldvYVlackc1c2J6eEhTZllQeWdnd01BczhZWTBiOGZFWTRIUEFMRU5TbjM5emZzcHBrdG8?oc=5",
+      "published": "Mon, 20 Jul 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Определены самые покупаемые новостройки Москвы и Подмосковья в июне – новости на сайте Novostroy-M.ru Novostroy-M"
     },
     {
-      "category": "Мировая экономика",
-      "title": "Экономика Японии оказалась на краю пропасти",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGc5Nm1FNUMzRW9sN2NCd3RsbG9VUllYMUF2V3IxRnVQUTFtcnBHN3d2cnBVcEVicEpKTi1EWmdNRW1IRi1zYkpXclpzTnlfeXdrbHM3ZjdYREZVZjZwMDl3c2tWYTJWcENzWDhCYnJxanhacXhoX1VjQk5BV1E5eU9pODladUVVYjRkaUx0VE5BQkx1MlE?oc=5",
-      "published": "Fri, 10 Jul 2026 12:13:20 GMT",
-      "source": "Эксперт",
-      "description": "Экономика Японии оказалась на краю пропасти Эксперт"
+      "category": "Недвижимость Москвы и МО",
+      "title": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYms4Qm5qamt3V04wQXV0WGZISElXV05CenNXUWs5eGlPQTRDQ05NbEJsR3Y1bExpMjJFcnpadE1LUjF6aXV6akYySnZlNzVUeUthQXNfNFQwWW5zVU1OQVYtNUlOQ08wYm91bg?oc=5",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "Novostroy-M",
+      "description": "Купить квартиру выгодно: старты продаж в новостройках Москвы и Московской области в июне Novostroy-M"
     },
     {
       "category": "Ипотека и регулирование",
@@ -560,6 +544,22 @@
       "published": "Thu, 18 Jun 2026 07:00:00 GMT",
       "source": "Ведомости",
       "description": "Минстрой анонсировал изменение правил семейной ипотеки с 1 июля Ведомости"
+    },
+    {
+      "category": "Ипотека и регулирование",
+      "title": "Стройка столкнется с кризисом при сохранении размера ключевой ставки",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjVtZmx5LTE2clFvZ0hPTUNUeXgtMnk3QTd6bGNXOVpIT09rRnJQSlBFNW5oMUtCTVJaeHlzYnQ0c1NxSGJUVnRsMGtqc3VNeTRLdW9Lak9xZDdFeC0tZTZhSWc4VFRpT01oRUt2LUp3dUtRbUpsb3pCWkYxbzhYek5SLUJBYVhIZndTakFMYXhwVUVKaHhvZ1ZKWG9PWDdnTE1V?oc=5",
+      "published": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "Московская перспектива",
+      "description": "Стройка столкнется с кризисом при сохранении размера ключевой ставки Московская перспектива"
+    },
+    {
+      "category": "Ипотека и регулирование",
+      "title": "Недетский процент: ипотечная реформа может больно ударить по семьям с одним ребёнком",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90M0JfRzZDaThJYmNrYzVNdF9mQkVTVGxvc0VhQVRZS2s5Zk9Id00xZFFsaGFWSHQ4MVJhTjhwTjNJV21veGpTV0dKLWNLNnU1b2xYeVdMcFlwRXFVNXZ6REVLd0R0UkF6T3JqYdIBd0FVX3lxTE02dHg4WlBWb01VX2Rodi1KRWlFSlZPcXpaTDV3X3k2NHFydGJlYjFMeXU4TnA3X1Y0WGU2Z3NSaFBSZVdXeHFTU1ZPLUc4dnJnNnNzOHFyRTlHU3dtaFpMVkdRS2hCYzhXNHY5b0gzZTdFOGQyZXpR?oc=5",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "source": "dp.ru",
+      "description": "Недетский процент: ипотечная реформа может больно ударить по семьям с одним ребёнком dp.ru"
     }
   ]
 }
